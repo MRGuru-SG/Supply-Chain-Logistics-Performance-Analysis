@@ -1,0 +1,9 @@
+Carrier_ID,Carrier_Name,Transport_Mode,Service_Tier,Base_Cost_Per_Km,Target_SLA_Days
+CAR001,BlueDart Express,Air,Express,3.2,2
+CAR002,Delhivery Surface,Road,Standard,1.4,5
+CAR003,DHL Global Forwarding,Air,Priority,3.8,2
+CAR004,FedEx Express,Air,Express,3.5,2
+CAR005,DTDC Cargo,Road,Economy,1.2,6
+CAR006,Safexpress Logistics,Road,Heavy Cargo,1.8,7
+CAR007,TCI Freight,Multi-modal,Economy,1.1,8
+CAR008,Shadowfax Enterprise,Last-Mile Road,Hyperlocal,1.6,3

@@ -1,0 +1,1201 @@
+Customer_ID,Company_Name,Industry_Segment,Destination_City,State,Region,Tier,Distance_Km
+CUST_00001,Client Enterprise 1,Automotive,Chandigarh,Punjab,North,Tier 2,222
+CUST_00002,Client Enterprise 2,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,1123
+CUST_00003,Client Enterprise 3,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,539
+CUST_00004,Client Enterprise 4,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,476
+CUST_00005,Client Enterprise 5,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,250
+CUST_00006,Client Enterprise 6,Automotive,Chennai,Tamil Nadu,South,Tier 1,1015
+CUST_00007,Client Enterprise 7,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,2585
+CUST_00008,Client Enterprise 8,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,934
+CUST_00009,Client Enterprise 9,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,1838
+CUST_00010,Client Enterprise 10,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2533
+CUST_00011,Client Enterprise 11,Automotive,Kochi,Kerala,South,Tier 2,773
+CUST_00012,Client Enterprise 12,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1513
+CUST_00013,Client Enterprise 13,Electronics,Kochi,Kerala,South,Tier 2,1001
+CUST_00014,Client Enterprise 14,Retail FMCG,Patna,Bihar,East,Tier 2,538
+CUST_00015,Client Enterprise 15,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,516
+CUST_00016,Client Enterprise 16,Retail FMCG,Pune,Maharashtra,West,Tier 1,2592
+CUST_00017,Client Enterprise 17,Automotive,Kochi,Kerala,South,Tier 2,2001
+CUST_00018,Client Enterprise 18,Automotive,Noida,Uttar Pradesh,North,Tier 1,1670
+CUST_00019,Client Enterprise 19,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,1320
+CUST_00020,Client Enterprise 20,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1601
+CUST_00021,Client Enterprise 21,Electronics,Gurugram,Haryana,North,Tier 1,404
+CUST_00022,Client Enterprise 22,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,1305
+CUST_00023,Client Enterprise 23,Electronics,Madurai,Tamil Nadu,South,Tier 2,533
+CUST_00024,Client Enterprise 24,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1977
+CUST_00025,Client Enterprise 25,Retail FMCG,Chandigarh,Punjab,North,Tier 2,786
+CUST_00026,Client Enterprise 26,Retail FMCG,Pune,Maharashtra,West,Tier 1,978
+CUST_00027,Client Enterprise 27,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,412
+CUST_00028,Client Enterprise 28,Electronics,Jaipur,Rajasthan,North,Tier 2,2307
+CUST_00029,Client Enterprise 29,Electronics,Bhubaneswar,Odisha,East,Tier 2,789
+CUST_00030,Client Enterprise 30,Pharmaceuticals,Surat,Gujarat,West,Tier 2,1225
+CUST_00031,Client Enterprise 31,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1019
+CUST_00032,Client Enterprise 32,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,349
+CUST_00033,Client Enterprise 33,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1412
+CUST_00034,Client Enterprise 34,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,391
+CUST_00035,Client Enterprise 35,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,1408
+CUST_00036,Client Enterprise 36,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,1740
+CUST_00037,Client Enterprise 37,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,705
+CUST_00038,Client Enterprise 38,Electronics,Kochi,Kerala,South,Tier 2,1130
+CUST_00039,Client Enterprise 39,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,2327
+CUST_00040,Client Enterprise 40,Industrial Heavy,Kochi,Kerala,South,Tier 2,1874
+CUST_00041,Client Enterprise 41,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1602
+CUST_00042,Client Enterprise 42,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2207
+CUST_00043,Client Enterprise 43,Automotive,Vadodara,Gujarat,West,Tier 2,312
+CUST_00044,Client Enterprise 44,Electronics,Salem,Tamil Nadu,South,Tier 2,775
+CUST_00045,Client Enterprise 45,Pharmaceuticals,Guwahati,Assam,East,Tier 3,2562
+CUST_00046,Client Enterprise 46,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1683
+CUST_00047,Client Enterprise 47,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,2287
+CUST_00048,Client Enterprise 48,Industrial Heavy,Kochi,Kerala,South,Tier 2,167
+CUST_00049,Client Enterprise 49,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,2319
+CUST_00050,Client Enterprise 50,Retail FMCG,Patna,Bihar,East,Tier 2,1513
+CUST_00051,Client Enterprise 51,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1900
+CUST_00052,Client Enterprise 52,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,133
+CUST_00053,Client Enterprise 53,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,2170
+CUST_00054,Client Enterprise 54,Electronics,Patna,Bihar,East,Tier 2,2199
+CUST_00055,Client Enterprise 55,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,2199
+CUST_00056,Client Enterprise 56,Electronics,Jaipur,Rajasthan,North,Tier 2,746
+CUST_00057,Client Enterprise 57,Electronics,Pune,Maharashtra,West,Tier 1,2329
+CUST_00058,Client Enterprise 58,Industrial Heavy,Patna,Bihar,East,Tier 2,122
+CUST_00059,Client Enterprise 59,Retail FMCG,Jaipur,Rajasthan,North,Tier 2,2121
+CUST_00060,Client Enterprise 60,Automotive,Chennai,Tamil Nadu,South,Tier 1,1606
+CUST_00061,Client Enterprise 61,Retail FMCG,Guwahati,Assam,East,Tier 3,1100
+CUST_00062,Client Enterprise 62,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,2443
+CUST_00063,Client Enterprise 63,Automotive,Madurai,Tamil Nadu,South,Tier 2,2110
+CUST_00064,Client Enterprise 64,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,635
+CUST_00065,Client Enterprise 65,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,2371
+CUST_00066,Client Enterprise 66,Retail FMCG,Mysuru,Karnataka,South,Tier 2,2281
+CUST_00067,Client Enterprise 67,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,987
+CUST_00068,Client Enterprise 68,Electronics,Noida,Uttar Pradesh,North,Tier 1,1396
+CUST_00069,Client Enterprise 69,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1914
+CUST_00070,Client Enterprise 70,Pharmaceuticals,Delhi,Delhi,North,Tier 1,615
+CUST_00071,Client Enterprise 71,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,382
+CUST_00072,Client Enterprise 72,Automotive,Mumbai,Maharashtra,West,Tier 1,2529
+CUST_00073,Client Enterprise 73,Electronics,Noida,Uttar Pradesh,North,Tier 1,2530
+CUST_00074,Client Enterprise 74,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,410
+CUST_00075,Client Enterprise 75,Automotive,Kolkata,West Bengal,East,Tier 1,1057
+CUST_00076,Client Enterprise 76,Automotive,Madurai,Tamil Nadu,South,Tier 2,1473
+CUST_00077,Client Enterprise 77,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,1094
+CUST_00078,Client Enterprise 78,Pharmaceuticals,Kochi,Kerala,South,Tier 2,997
+CUST_00079,Client Enterprise 79,Electronics,Noida,Uttar Pradesh,North,Tier 1,2458
+CUST_00080,Client Enterprise 80,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1115
+CUST_00081,Client Enterprise 81,Pharmaceuticals,Guwahati,Assam,East,Tier 3,1787
+CUST_00082,Client Enterprise 82,Automotive,Hyderabad,Telangana,South,Tier 1,517
+CUST_00083,Client Enterprise 83,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,1571
+CUST_00084,Client Enterprise 84,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,2032
+CUST_00085,Client Enterprise 85,Automotive,Bhubaneswar,Odisha,East,Tier 2,523
+CUST_00086,Client Enterprise 86,Pharmaceuticals,Coimbatore,Tamil Nadu,South,Tier 2,1509
+CUST_00087,Client Enterprise 87,Automotive,Guwahati,Assam,East,Tier 3,1138
+CUST_00088,Client Enterprise 88,Electronics,Hyderabad,Telangana,South,Tier 1,2316
+CUST_00089,Client Enterprise 89,Electronics,Surat,Gujarat,West,Tier 2,1848
+CUST_00090,Client Enterprise 90,Retail FMCG,Mysuru,Karnataka,South,Tier 2,2014
+CUST_00091,Client Enterprise 91,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1935
+CUST_00092,Client Enterprise 92,Industrial Heavy,Guwahati,Assam,East,Tier 3,521
+CUST_00093,Client Enterprise 93,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,180
+CUST_00094,Client Enterprise 94,Electronics,Madurai,Tamil Nadu,South,Tier 2,801
+CUST_00095,Client Enterprise 95,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,2091
+CUST_00096,Client Enterprise 96,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,360
+CUST_00097,Client Enterprise 97,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,128
+CUST_00098,Client Enterprise 98,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1983
+CUST_00099,Client Enterprise 99,Pharmaceuticals,Thiruvananthapuram,Kerala,South,Tier 2,2396
+CUST_00100,Client Enterprise 100,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,754
+CUST_00101,Client Enterprise 101,Retail FMCG,Hyderabad,Telangana,South,Tier 1,1011
+CUST_00102,Client Enterprise 102,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2340
+CUST_00103,Client Enterprise 103,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,354
+CUST_00104,Client Enterprise 104,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2072
+CUST_00105,Client Enterprise 105,Industrial Heavy,Delhi,Delhi,North,Tier 1,764
+CUST_00106,Client Enterprise 106,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,448
+CUST_00107,Client Enterprise 107,Automotive,Mysuru,Karnataka,South,Tier 2,2557
+CUST_00108,Client Enterprise 108,Electronics,Madurai,Tamil Nadu,South,Tier 2,1773
+CUST_00109,Client Enterprise 109,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,1128
+CUST_00110,Client Enterprise 110,Industrial Heavy,Gurugram,Haryana,North,Tier 1,282
+CUST_00111,Client Enterprise 111,Automotive,Jaipur,Rajasthan,North,Tier 2,1837
+CUST_00112,Client Enterprise 112,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,2435
+CUST_00113,Client Enterprise 113,Retail FMCG,Delhi,Delhi,North,Tier 1,1188
+CUST_00114,Client Enterprise 114,Retail FMCG,Hyderabad,Telangana,South,Tier 1,1097
+CUST_00115,Client Enterprise 115,Pharmaceuticals,Kochi,Kerala,South,Tier 2,656
+CUST_00116,Client Enterprise 116,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,1992
+CUST_00117,Client Enterprise 117,Automotive,Mumbai,Maharashtra,West,Tier 1,158
+CUST_00118,Client Enterprise 118,Industrial Heavy,Surat,Gujarat,West,Tier 2,2426
+CUST_00119,Client Enterprise 119,Automotive,Salem,Tamil Nadu,South,Tier 2,2322
+CUST_00120,Client Enterprise 120,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,1206
+CUST_00121,Client Enterprise 121,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,401
+CUST_00122,Client Enterprise 122,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,1287
+CUST_00123,Client Enterprise 123,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,2345
+CUST_00124,Client Enterprise 124,Retail FMCG,Kolkata,West Bengal,East,Tier 1,2286
+CUST_00125,Client Enterprise 125,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,1346
+CUST_00126,Client Enterprise 126,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,670
+CUST_00127,Client Enterprise 127,Automotive,Kochi,Kerala,South,Tier 2,558
+CUST_00128,Client Enterprise 128,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,756
+CUST_00129,Client Enterprise 129,Retail FMCG,Kochi,Kerala,South,Tier 2,2597
+CUST_00130,Client Enterprise 130,Retail FMCG,Hyderabad,Telangana,South,Tier 1,953
+CUST_00131,Client Enterprise 131,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,2190
+CUST_00132,Client Enterprise 132,Retail FMCG,Vadodara,Gujarat,West,Tier 2,328
+CUST_00133,Client Enterprise 133,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1253
+CUST_00134,Client Enterprise 134,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,1486
+CUST_00135,Client Enterprise 135,Electronics,Patna,Bihar,East,Tier 2,1192
+CUST_00136,Client Enterprise 136,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,2379
+CUST_00137,Client Enterprise 137,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,2417
+CUST_00138,Client Enterprise 138,Automotive,Chennai,Tamil Nadu,South,Tier 1,428
+CUST_00139,Client Enterprise 139,Electronics,Kolkata,West Bengal,East,Tier 1,2354
+CUST_00140,Client Enterprise 140,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2505
+CUST_00141,Client Enterprise 141,Electronics,Noida,Uttar Pradesh,North,Tier 1,1880
+CUST_00142,Client Enterprise 142,Automotive,Bengaluru,Karnataka,South,Tier 1,1382
+CUST_00143,Client Enterprise 143,Automotive,Pune,Maharashtra,West,Tier 1,1585
+CUST_00144,Client Enterprise 144,Electronics,Hyderabad,Telangana,South,Tier 1,541
+CUST_00145,Client Enterprise 145,Industrial Heavy,Pune,Maharashtra,West,Tier 1,1784
+CUST_00146,Client Enterprise 146,Electronics,Jaipur,Rajasthan,North,Tier 2,1089
+CUST_00147,Client Enterprise 147,Electronics,Mysuru,Karnataka,South,Tier 2,1808
+CUST_00148,Client Enterprise 148,Electronics,Chennai,Tamil Nadu,South,Tier 1,1480
+CUST_00149,Client Enterprise 149,Pharmaceuticals,Guwahati,Assam,East,Tier 3,1136
+CUST_00150,Client Enterprise 150,Electronics,Kochi,Kerala,South,Tier 2,562
+CUST_00151,Client Enterprise 151,Automotive,Nagpur,Maharashtra,West,Tier 2,2047
+CUST_00152,Client Enterprise 152,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2005
+CUST_00153,Client Enterprise 153,Retail FMCG,Pune,Maharashtra,West,Tier 1,1052
+CUST_00154,Client Enterprise 154,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,911
+CUST_00155,Client Enterprise 155,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1261
+CUST_00156,Client Enterprise 156,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,1558
+CUST_00157,Client Enterprise 157,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1757
+CUST_00158,Client Enterprise 158,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,1476
+CUST_00159,Client Enterprise 159,Automotive,Chennai,Tamil Nadu,South,Tier 1,1189
+CUST_00160,Client Enterprise 160,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,1207
+CUST_00161,Client Enterprise 161,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,2563
+CUST_00162,Client Enterprise 162,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,1404
+CUST_00163,Client Enterprise 163,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,2214
+CUST_00164,Client Enterprise 164,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,2481
+CUST_00165,Client Enterprise 165,Retail FMCG,Hyderabad,Telangana,South,Tier 1,301
+CUST_00166,Client Enterprise 166,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,126
+CUST_00167,Client Enterprise 167,Industrial Heavy,Delhi,Delhi,North,Tier 1,927
+CUST_00168,Client Enterprise 168,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,406
+CUST_00169,Client Enterprise 169,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,1405
+CUST_00170,Client Enterprise 170,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,1350
+CUST_00171,Client Enterprise 171,Retail FMCG,Delhi,Delhi,North,Tier 1,1792
+CUST_00172,Client Enterprise 172,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,1331
+CUST_00173,Client Enterprise 173,Electronics,Noida,Uttar Pradesh,North,Tier 1,905
+CUST_00174,Client Enterprise 174,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,832
+CUST_00175,Client Enterprise 175,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1352
+CUST_00176,Client Enterprise 176,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,121
+CUST_00177,Client Enterprise 177,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,980
+CUST_00178,Client Enterprise 178,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,1439
+CUST_00179,Client Enterprise 179,Pharmaceuticals,Surat,Gujarat,West,Tier 2,1931
+CUST_00180,Client Enterprise 180,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,2213
+CUST_00181,Client Enterprise 181,Electronics,Vadodara,Gujarat,West,Tier 2,467
+CUST_00182,Client Enterprise 182,Industrial Heavy,Thiruvananthapuram,Kerala,South,Tier 2,1492
+CUST_00183,Client Enterprise 183,Electronics,Madurai,Tamil Nadu,South,Tier 2,1391
+CUST_00184,Client Enterprise 184,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,723
+CUST_00185,Client Enterprise 185,Automotive,Chennai,Tamil Nadu,South,Tier 1,1122
+CUST_00186,Client Enterprise 186,Industrial Heavy,Vadodara,Gujarat,West,Tier 2,418
+CUST_00187,Client Enterprise 187,Pharmaceuticals,Surat,Gujarat,West,Tier 2,2477
+CUST_00188,Client Enterprise 188,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,2144
+CUST_00189,Client Enterprise 189,Electronics,Nagpur,Maharashtra,West,Tier 2,724
+CUST_00190,Client Enterprise 190,Automotive,Chandigarh,Punjab,North,Tier 2,556
+CUST_00191,Client Enterprise 191,Pharmaceuticals,Patna,Bihar,East,Tier 2,1016
+CUST_00192,Client Enterprise 192,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,2022
+CUST_00193,Client Enterprise 193,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,1140
+CUST_00194,Client Enterprise 194,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,666
+CUST_00195,Client Enterprise 195,Pharmaceuticals,Guwahati,Assam,East,Tier 3,2295
+CUST_00196,Client Enterprise 196,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,1419
+CUST_00197,Client Enterprise 197,Pharmaceuticals,Patna,Bihar,East,Tier 2,2187
+CUST_00198,Client Enterprise 198,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,1946
+CUST_00199,Client Enterprise 199,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1963
+CUST_00200,Client Enterprise 200,Electronics,Kochi,Kerala,South,Tier 2,1255
+CUST_00201,Client Enterprise 201,Industrial Heavy,Patna,Bihar,East,Tier 2,2104
+CUST_00202,Client Enterprise 202,Electronics,Chandigarh,Punjab,North,Tier 2,1244
+CUST_00203,Client Enterprise 203,Automotive,Surat,Gujarat,West,Tier 2,1290
+CUST_00204,Client Enterprise 204,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,1495
+CUST_00205,Client Enterprise 205,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,450
+CUST_00206,Client Enterprise 206,Electronics,Bengaluru,Karnataka,South,Tier 1,1067
+CUST_00207,Client Enterprise 207,Electronics,Nagpur,Maharashtra,West,Tier 2,996
+CUST_00208,Client Enterprise 208,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1789
+CUST_00209,Client Enterprise 209,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,2028
+CUST_00210,Client Enterprise 210,Automotive,Ahmedabad,Gujarat,West,Tier 1,967
+CUST_00211,Client Enterprise 211,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,2512
+CUST_00212,Client Enterprise 212,Automotive,Kolkata,West Bengal,East,Tier 1,2478
+CUST_00213,Client Enterprise 213,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,144
+CUST_00214,Client Enterprise 214,Retail FMCG,Pune,Maharashtra,West,Tier 1,1717
+CUST_00215,Client Enterprise 215,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,2356
+CUST_00216,Client Enterprise 216,Industrial Heavy,Guwahati,Assam,East,Tier 3,1023
+CUST_00217,Client Enterprise 217,Electronics,Vadodara,Gujarat,West,Tier 2,1237
+CUST_00218,Client Enterprise 218,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,238
+CUST_00219,Client Enterprise 219,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1776
+CUST_00220,Client Enterprise 220,Electronics,Bhubaneswar,Odisha,East,Tier 2,2034
+CUST_00221,Client Enterprise 221,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,2307
+CUST_00222,Client Enterprise 222,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,2544
+CUST_00223,Client Enterprise 223,Automotive,Gurugram,Haryana,North,Tier 1,463
+CUST_00224,Client Enterprise 224,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,675
+CUST_00225,Client Enterprise 225,Electronics,Surat,Gujarat,West,Tier 2,325
+CUST_00226,Client Enterprise 226,Pharmaceuticals,Kochi,Kerala,South,Tier 2,1460
+CUST_00227,Client Enterprise 227,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,1458
+CUST_00228,Client Enterprise 228,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,1259
+CUST_00229,Client Enterprise 229,Pharmaceuticals,Patna,Bihar,East,Tier 2,1153
+CUST_00230,Client Enterprise 230,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,199
+CUST_00231,Client Enterprise 231,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,333
+CUST_00232,Client Enterprise 232,Electronics,Pune,Maharashtra,West,Tier 1,401
+CUST_00233,Client Enterprise 233,Automotive,Patna,Bihar,East,Tier 2,247
+CUST_00234,Client Enterprise 234,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,203
+CUST_00235,Client Enterprise 235,Electronics,Jaipur,Rajasthan,North,Tier 2,1097
+CUST_00236,Client Enterprise 236,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,588
+CUST_00237,Client Enterprise 237,Electronics,Gurugram,Haryana,North,Tier 1,2024
+CUST_00238,Client Enterprise 238,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1630
+CUST_00239,Client Enterprise 239,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,589
+CUST_00240,Client Enterprise 240,Electronics,Patna,Bihar,East,Tier 2,1394
+CUST_00241,Client Enterprise 241,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,225
+CUST_00242,Client Enterprise 242,Industrial Heavy,Thiruvananthapuram,Kerala,South,Tier 2,1657
+CUST_00243,Client Enterprise 243,Electronics,Nagpur,Maharashtra,West,Tier 2,431
+CUST_00244,Client Enterprise 244,Electronics,Gurugram,Haryana,North,Tier 1,537
+CUST_00245,Client Enterprise 245,Retail FMCG,Kolkata,West Bengal,East,Tier 1,2579
+CUST_00246,Client Enterprise 246,Automotive,Guwahati,Assam,East,Tier 3,2438
+CUST_00247,Client Enterprise 247,Automotive,Guwahati,Assam,East,Tier 3,1542
+CUST_00248,Client Enterprise 248,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,1637
+CUST_00249,Client Enterprise 249,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,1517
+CUST_00250,Client Enterprise 250,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,2127
+CUST_00251,Client Enterprise 251,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1603
+CUST_00252,Client Enterprise 252,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,746
+CUST_00253,Client Enterprise 253,Electronics,Ahmedabad,Gujarat,West,Tier 1,2257
+CUST_00254,Client Enterprise 254,Retail FMCG,Chandigarh,Punjab,North,Tier 2,2324
+CUST_00255,Client Enterprise 255,Pharmaceuticals,Patna,Bihar,East,Tier 2,2024
+CUST_00256,Client Enterprise 256,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,1219
+CUST_00257,Client Enterprise 257,Electronics,Mumbai,Maharashtra,West,Tier 1,474
+CUST_00258,Client Enterprise 258,Pharmaceuticals,Kochi,Kerala,South,Tier 2,1118
+CUST_00259,Client Enterprise 259,Pharmaceuticals,Patna,Bihar,East,Tier 2,2454
+CUST_00260,Client Enterprise 260,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1497
+CUST_00261,Client Enterprise 261,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,1451
+CUST_00262,Client Enterprise 262,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,988
+CUST_00263,Client Enterprise 263,Retail FMCG,Pune,Maharashtra,West,Tier 1,1514
+CUST_00264,Client Enterprise 264,Industrial Heavy,Kochi,Kerala,South,Tier 2,1251
+CUST_00265,Client Enterprise 265,Automotive,Noida,Uttar Pradesh,North,Tier 1,2236
+CUST_00266,Client Enterprise 266,Automotive,Hyderabad,Telangana,South,Tier 1,1108
+CUST_00267,Client Enterprise 267,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,2121
+CUST_00268,Client Enterprise 268,Electronics,Noida,Uttar Pradesh,North,Tier 1,2070
+CUST_00269,Client Enterprise 269,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,1955
+CUST_00270,Client Enterprise 270,Automotive,Guwahati,Assam,East,Tier 3,501
+CUST_00271,Client Enterprise 271,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,1776
+CUST_00272,Client Enterprise 272,Electronics,Kolkata,West Bengal,East,Tier 1,1374
+CUST_00273,Client Enterprise 273,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,1631
+CUST_00274,Client Enterprise 274,Industrial Heavy,Vadodara,Gujarat,West,Tier 2,2294
+CUST_00275,Client Enterprise 275,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,2374
+CUST_00276,Client Enterprise 276,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1978
+CUST_00277,Client Enterprise 277,Retail FMCG,Kochi,Kerala,South,Tier 2,1149
+CUST_00278,Client Enterprise 278,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,908
+CUST_00279,Client Enterprise 279,Automotive,Mumbai,Maharashtra,West,Tier 1,2314
+CUST_00280,Client Enterprise 280,Electronics,Patna,Bihar,East,Tier 2,904
+CUST_00281,Client Enterprise 281,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,1252
+CUST_00282,Client Enterprise 282,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,2268
+CUST_00283,Client Enterprise 283,Retail FMCG,Jaipur,Rajasthan,North,Tier 2,531
+CUST_00284,Client Enterprise 284,Retail FMCG,Hyderabad,Telangana,South,Tier 1,1051
+CUST_00285,Client Enterprise 285,Electronics,Pune,Maharashtra,West,Tier 1,1358
+CUST_00286,Client Enterprise 286,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,638
+CUST_00287,Client Enterprise 287,Automotive,Kochi,Kerala,South,Tier 2,343
+CUST_00288,Client Enterprise 288,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,637
+CUST_00289,Client Enterprise 289,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,540
+CUST_00290,Client Enterprise 290,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,1284
+CUST_00291,Client Enterprise 291,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,1924
+CUST_00292,Client Enterprise 292,Electronics,Mumbai,Maharashtra,West,Tier 1,330
+CUST_00293,Client Enterprise 293,Pharmaceuticals,Kochi,Kerala,South,Tier 2,587
+CUST_00294,Client Enterprise 294,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,2134
+CUST_00295,Client Enterprise 295,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,339
+CUST_00296,Client Enterprise 296,Electronics,Bengaluru,Karnataka,South,Tier 1,2425
+CUST_00297,Client Enterprise 297,Automotive,Thiruvananthapuram,Kerala,South,Tier 2,1136
+CUST_00298,Client Enterprise 298,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,1824
+CUST_00299,Client Enterprise 299,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1044
+CUST_00300,Client Enterprise 300,Industrial Heavy,Patna,Bihar,East,Tier 2,1678
+CUST_00301,Client Enterprise 301,Pharmaceuticals,Surat,Gujarat,West,Tier 2,1337
+CUST_00302,Client Enterprise 302,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1370
+CUST_00303,Client Enterprise 303,Industrial Heavy,Gurugram,Haryana,North,Tier 1,366
+CUST_00304,Client Enterprise 304,Automotive,Jaipur,Rajasthan,North,Tier 2,971
+CUST_00305,Client Enterprise 305,Electronics,Chandigarh,Punjab,North,Tier 2,1203
+CUST_00306,Client Enterprise 306,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,763
+CUST_00307,Client Enterprise 307,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2380
+CUST_00308,Client Enterprise 308,Electronics,Madurai,Tamil Nadu,South,Tier 2,130
+CUST_00309,Client Enterprise 309,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,2552
+CUST_00310,Client Enterprise 310,Retail FMCG,Vadodara,Gujarat,West,Tier 2,253
+CUST_00311,Client Enterprise 311,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,1278
+CUST_00312,Client Enterprise 312,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,411
+CUST_00313,Client Enterprise 313,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,1203
+CUST_00314,Client Enterprise 314,Industrial Heavy,Guwahati,Assam,East,Tier 3,930
+CUST_00315,Client Enterprise 315,Automotive,Ahmedabad,Gujarat,West,Tier 1,2350
+CUST_00316,Client Enterprise 316,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,1208
+CUST_00317,Client Enterprise 317,Automotive,Bengaluru,Karnataka,South,Tier 1,364
+CUST_00318,Client Enterprise 318,Retail FMCG,Mysuru,Karnataka,South,Tier 2,2557
+CUST_00319,Client Enterprise 319,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,1302
+CUST_00320,Client Enterprise 320,Automotive,Surat,Gujarat,West,Tier 2,2039
+CUST_00321,Client Enterprise 321,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1768
+CUST_00322,Client Enterprise 322,Industrial Heavy,Kochi,Kerala,South,Tier 2,2331
+CUST_00323,Client Enterprise 323,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,449
+CUST_00324,Client Enterprise 324,Automotive,Jaipur,Rajasthan,North,Tier 2,1889
+CUST_00325,Client Enterprise 325,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,2592
+CUST_00326,Client Enterprise 326,Automotive,Kochi,Kerala,South,Tier 2,494
+CUST_00327,Client Enterprise 327,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,2524
+CUST_00328,Client Enterprise 328,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,2480
+CUST_00329,Client Enterprise 329,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,2047
+CUST_00330,Client Enterprise 330,Pharmaceuticals,Delhi,Delhi,North,Tier 1,1259
+CUST_00331,Client Enterprise 331,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,1905
+CUST_00332,Client Enterprise 332,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,493
+CUST_00333,Client Enterprise 333,Retail FMCG,Vadodara,Gujarat,West,Tier 2,1792
+CUST_00334,Client Enterprise 334,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,548
+CUST_00335,Client Enterprise 335,Retail FMCG,Mysuru,Karnataka,South,Tier 2,1806
+CUST_00336,Client Enterprise 336,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1300
+CUST_00337,Client Enterprise 337,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,2373
+CUST_00338,Client Enterprise 338,Pharmaceuticals,Coimbatore,Tamil Nadu,South,Tier 2,480
+CUST_00339,Client Enterprise 339,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1444
+CUST_00340,Client Enterprise 340,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,2227
+CUST_00341,Client Enterprise 341,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,2012
+CUST_00342,Client Enterprise 342,Automotive,Ahmedabad,Gujarat,West,Tier 1,888
+CUST_00343,Client Enterprise 343,Retail FMCG,Delhi,Delhi,North,Tier 1,2161
+CUST_00344,Client Enterprise 344,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,331
+CUST_00345,Client Enterprise 345,Retail FMCG,Hyderabad,Telangana,South,Tier 1,2369
+CUST_00346,Client Enterprise 346,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1914
+CUST_00347,Client Enterprise 347,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,617
+CUST_00348,Client Enterprise 348,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,1100
+CUST_00349,Client Enterprise 349,Electronics,Kolkata,West Bengal,East,Tier 1,1392
+CUST_00350,Client Enterprise 350,Automotive,Noida,Uttar Pradesh,North,Tier 1,2382
+CUST_00351,Client Enterprise 351,Automotive,Ahmedabad,Gujarat,West,Tier 1,1040
+CUST_00352,Client Enterprise 352,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,601
+CUST_00353,Client Enterprise 353,Electronics,Chandigarh,Punjab,North,Tier 2,2161
+CUST_00354,Client Enterprise 354,Retail FMCG,Kolkata,West Bengal,East,Tier 1,2204
+CUST_00355,Client Enterprise 355,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1821
+CUST_00356,Client Enterprise 356,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,1118
+CUST_00357,Client Enterprise 357,Industrial Heavy,Surat,Gujarat,West,Tier 2,712
+CUST_00358,Client Enterprise 358,Electronics,Nagpur,Maharashtra,West,Tier 2,2575
+CUST_00359,Client Enterprise 359,Electronics,Delhi,Delhi,North,Tier 1,405
+CUST_00360,Client Enterprise 360,Pharmaceuticals,Kochi,Kerala,South,Tier 2,1512
+CUST_00361,Client Enterprise 361,Industrial Heavy,Guwahati,Assam,East,Tier 3,1214
+CUST_00362,Client Enterprise 362,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,1342
+CUST_00363,Client Enterprise 363,Industrial Heavy,Gurugram,Haryana,North,Tier 1,2125
+CUST_00364,Client Enterprise 364,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,2326
+CUST_00365,Client Enterprise 365,Retail FMCG,Vadodara,Gujarat,West,Tier 2,1481
+CUST_00366,Client Enterprise 366,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,1665
+CUST_00367,Client Enterprise 367,Retail FMCG,Surat,Gujarat,West,Tier 2,892
+CUST_00368,Client Enterprise 368,Electronics,Kolkata,West Bengal,East,Tier 1,2462
+CUST_00369,Client Enterprise 369,Electronics,Nagpur,Maharashtra,West,Tier 2,1802
+CUST_00370,Client Enterprise 370,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2057
+CUST_00371,Client Enterprise 371,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1701
+CUST_00372,Client Enterprise 372,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,2148
+CUST_00373,Client Enterprise 373,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,2177
+CUST_00374,Client Enterprise 374,Retail FMCG,Gurugram,Haryana,North,Tier 1,531
+CUST_00375,Client Enterprise 375,Automotive,Surat,Gujarat,West,Tier 2,2274
+CUST_00376,Client Enterprise 376,Automotive,Surat,Gujarat,West,Tier 2,710
+CUST_00377,Client Enterprise 377,Electronics,Ahmedabad,Gujarat,West,Tier 1,426
+CUST_00378,Client Enterprise 378,Retail FMCG,Vadodara,Gujarat,West,Tier 2,1506
+CUST_00379,Client Enterprise 379,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,448
+CUST_00380,Client Enterprise 380,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,1676
+CUST_00381,Client Enterprise 381,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,2336
+CUST_00382,Client Enterprise 382,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,400
+CUST_00383,Client Enterprise 383,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,1051
+CUST_00384,Client Enterprise 384,Automotive,Bhubaneswar,Odisha,East,Tier 2,1897
+CUST_00385,Client Enterprise 385,Automotive,Salem,Tamil Nadu,South,Tier 2,1937
+CUST_00386,Client Enterprise 386,Retail FMCG,Mysuru,Karnataka,South,Tier 2,238
+CUST_00387,Client Enterprise 387,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,349
+CUST_00388,Client Enterprise 388,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,1655
+CUST_00389,Client Enterprise 389,Electronics,Ahmedabad,Gujarat,West,Tier 1,1120
+CUST_00390,Client Enterprise 390,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2438
+CUST_00391,Client Enterprise 391,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,816
+CUST_00392,Client Enterprise 392,Automotive,Mysuru,Karnataka,South,Tier 2,1686
+CUST_00393,Client Enterprise 393,Electronics,Jaipur,Rajasthan,North,Tier 2,2158
+CUST_00394,Client Enterprise 394,Electronics,Gurugram,Haryana,North,Tier 1,1071
+CUST_00395,Client Enterprise 395,Retail FMCG,Surat,Gujarat,West,Tier 2,2002
+CUST_00396,Client Enterprise 396,Automotive,Kochi,Kerala,South,Tier 2,2025
+CUST_00397,Client Enterprise 397,Industrial Heavy,Thiruvananthapuram,Kerala,South,Tier 2,767
+CUST_00398,Client Enterprise 398,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1535
+CUST_00399,Client Enterprise 399,Retail FMCG,Gurugram,Haryana,North,Tier 1,1857
+CUST_00400,Client Enterprise 400,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1991
+CUST_00401,Client Enterprise 401,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,1695
+CUST_00402,Client Enterprise 402,Automotive,Vadodara,Gujarat,West,Tier 2,1091
+CUST_00403,Client Enterprise 403,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,1590
+CUST_00404,Client Enterprise 404,Retail FMCG,Gurugram,Haryana,North,Tier 1,1329
+CUST_00405,Client Enterprise 405,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,1244
+CUST_00406,Client Enterprise 406,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,320
+CUST_00407,Client Enterprise 407,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1292
+CUST_00408,Client Enterprise 408,Electronics,Patna,Bihar,East,Tier 2,1563
+CUST_00409,Client Enterprise 409,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,1146
+CUST_00410,Client Enterprise 410,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,517
+CUST_00411,Client Enterprise 411,Automotive,Chandigarh,Punjab,North,Tier 2,1385
+CUST_00412,Client Enterprise 412,Pharmaceuticals,Guwahati,Assam,East,Tier 3,256
+CUST_00413,Client Enterprise 413,Retail FMCG,Gurugram,Haryana,North,Tier 1,658
+CUST_00414,Client Enterprise 414,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,1458
+CUST_00415,Client Enterprise 415,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,839
+CUST_00416,Client Enterprise 416,Electronics,Hyderabad,Telangana,South,Tier 1,2329
+CUST_00417,Client Enterprise 417,Industrial Heavy,Pune,Maharashtra,West,Tier 1,2175
+CUST_00418,Client Enterprise 418,Electronics,Kochi,Kerala,South,Tier 2,1172
+CUST_00419,Client Enterprise 419,Retail FMCG,Vadodara,Gujarat,West,Tier 2,1507
+CUST_00420,Client Enterprise 420,Automotive,Guwahati,Assam,East,Tier 3,2038
+CUST_00421,Client Enterprise 421,Electronics,Madurai,Tamil Nadu,South,Tier 2,1044
+CUST_00422,Client Enterprise 422,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,2402
+CUST_00423,Client Enterprise 423,Automotive,Pune,Maharashtra,West,Tier 1,1736
+CUST_00424,Client Enterprise 424,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,2317
+CUST_00425,Client Enterprise 425,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1629
+CUST_00426,Client Enterprise 426,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,2514
+CUST_00427,Client Enterprise 427,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,563
+CUST_00428,Client Enterprise 428,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,2051
+CUST_00429,Client Enterprise 429,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,2419
+CUST_00430,Client Enterprise 430,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,1026
+CUST_00431,Client Enterprise 431,Automotive,Chandigarh,Punjab,North,Tier 2,2021
+CUST_00432,Client Enterprise 432,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1792
+CUST_00433,Client Enterprise 433,Electronics,Salem,Tamil Nadu,South,Tier 2,305
+CUST_00434,Client Enterprise 434,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2137
+CUST_00435,Client Enterprise 435,Automotive,Salem,Tamil Nadu,South,Tier 2,1081
+CUST_00436,Client Enterprise 436,Electronics,Noida,Uttar Pradesh,North,Tier 1,1711
+CUST_00437,Client Enterprise 437,Retail FMCG,Surat,Gujarat,West,Tier 2,2332
+CUST_00438,Client Enterprise 438,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,752
+CUST_00439,Client Enterprise 439,Automotive,Ahmedabad,Gujarat,West,Tier 1,2124
+CUST_00440,Client Enterprise 440,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1265
+CUST_00441,Client Enterprise 441,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,1009
+CUST_00442,Client Enterprise 442,Pharmaceuticals,Surat,Gujarat,West,Tier 2,1087
+CUST_00443,Client Enterprise 443,Automotive,Pune,Maharashtra,West,Tier 1,1624
+CUST_00444,Client Enterprise 444,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,368
+CUST_00445,Client Enterprise 445,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,897
+CUST_00446,Client Enterprise 446,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,495
+CUST_00447,Client Enterprise 447,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,2565
+CUST_00448,Client Enterprise 448,Automotive,Chennai,Tamil Nadu,South,Tier 1,1486
+CUST_00449,Client Enterprise 449,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2432
+CUST_00450,Client Enterprise 450,Automotive,Hyderabad,Telangana,South,Tier 1,2390
+CUST_00451,Client Enterprise 451,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,1004
+CUST_00452,Client Enterprise 452,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,724
+CUST_00453,Client Enterprise 453,Industrial Heavy,Guwahati,Assam,East,Tier 3,131
+CUST_00454,Client Enterprise 454,Electronics,Kochi,Kerala,South,Tier 2,652
+CUST_00455,Client Enterprise 455,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,834
+CUST_00456,Client Enterprise 456,Automotive,Salem,Tamil Nadu,South,Tier 2,659
+CUST_00457,Client Enterprise 457,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,1094
+CUST_00458,Client Enterprise 458,Retail FMCG,Gurugram,Haryana,North,Tier 1,184
+CUST_00459,Client Enterprise 459,Retail FMCG,Mysuru,Karnataka,South,Tier 2,334
+CUST_00460,Client Enterprise 460,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,2274
+CUST_00461,Client Enterprise 461,Automotive,Salem,Tamil Nadu,South,Tier 2,2070
+CUST_00462,Client Enterprise 462,Retail FMCG,Surat,Gujarat,West,Tier 2,2222
+CUST_00463,Client Enterprise 463,Automotive,Gurugram,Haryana,North,Tier 1,1971
+CUST_00464,Client Enterprise 464,Electronics,Delhi,Delhi,North,Tier 1,297
+CUST_00465,Client Enterprise 465,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,1355
+CUST_00466,Client Enterprise 466,Automotive,Surat,Gujarat,West,Tier 2,369
+CUST_00467,Client Enterprise 467,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,1866
+CUST_00468,Client Enterprise 468,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,2128
+CUST_00469,Client Enterprise 469,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,421
+CUST_00470,Client Enterprise 470,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,727
+CUST_00471,Client Enterprise 471,Electronics,Madurai,Tamil Nadu,South,Tier 2,1246
+CUST_00472,Client Enterprise 472,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,2366
+CUST_00473,Client Enterprise 473,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1680
+CUST_00474,Client Enterprise 474,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1327
+CUST_00475,Client Enterprise 475,Industrial Heavy,Surat,Gujarat,West,Tier 2,2599
+CUST_00476,Client Enterprise 476,Automotive,Ahmedabad,Gujarat,West,Tier 1,588
+CUST_00477,Client Enterprise 477,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1000
+CUST_00478,Client Enterprise 478,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,1055
+CUST_00479,Client Enterprise 479,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,1977
+CUST_00480,Client Enterprise 480,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,509
+CUST_00481,Client Enterprise 481,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,1400
+CUST_00482,Client Enterprise 482,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,1653
+CUST_00483,Client Enterprise 483,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,394
+CUST_00484,Client Enterprise 484,Automotive,Madurai,Tamil Nadu,South,Tier 2,501
+CUST_00485,Client Enterprise 485,Automotive,Ahmedabad,Gujarat,West,Tier 1,1646
+CUST_00486,Client Enterprise 486,Electronics,Guwahati,Assam,East,Tier 3,2398
+CUST_00487,Client Enterprise 487,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2420
+CUST_00488,Client Enterprise 488,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,620
+CUST_00489,Client Enterprise 489,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,1852
+CUST_00490,Client Enterprise 490,Automotive,Bhubaneswar,Odisha,East,Tier 2,1298
+CUST_00491,Client Enterprise 491,Retail FMCG,Jaipur,Rajasthan,North,Tier 2,1560
+CUST_00492,Client Enterprise 492,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,2198
+CUST_00493,Client Enterprise 493,Electronics,Hyderabad,Telangana,South,Tier 1,2095
+CUST_00494,Client Enterprise 494,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1554
+CUST_00495,Client Enterprise 495,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,590
+CUST_00496,Client Enterprise 496,Retail FMCG,Patna,Bihar,East,Tier 2,2471
+CUST_00497,Client Enterprise 497,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2417
+CUST_00498,Client Enterprise 498,Industrial Heavy,Patna,Bihar,East,Tier 2,2400
+CUST_00499,Client Enterprise 499,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,1215
+CUST_00500,Client Enterprise 500,Electronics,Chennai,Tamil Nadu,South,Tier 1,1239
+CUST_00501,Client Enterprise 501,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1511
+CUST_00502,Client Enterprise 502,Automotive,Pune,Maharashtra,West,Tier 1,863
+CUST_00503,Client Enterprise 503,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1761
+CUST_00504,Client Enterprise 504,Electronics,Madurai,Tamil Nadu,South,Tier 2,245
+CUST_00505,Client Enterprise 505,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,1001
+CUST_00506,Client Enterprise 506,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,1978
+CUST_00507,Client Enterprise 507,Electronics,Mumbai,Maharashtra,West,Tier 1,1635
+CUST_00508,Client Enterprise 508,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,2444
+CUST_00509,Client Enterprise 509,Automotive,Jaipur,Rajasthan,North,Tier 2,335
+CUST_00510,Client Enterprise 510,Electronics,Bengaluru,Karnataka,South,Tier 1,323
+CUST_00511,Client Enterprise 511,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,1234
+CUST_00512,Client Enterprise 512,Pharmaceuticals,Surat,Gujarat,West,Tier 2,2109
+CUST_00513,Client Enterprise 513,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1816
+CUST_00514,Client Enterprise 514,Electronics,Kochi,Kerala,South,Tier 2,2218
+CUST_00515,Client Enterprise 515,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1880
+CUST_00516,Client Enterprise 516,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,2549
+CUST_00517,Client Enterprise 517,Industrial Heavy,Vadodara,Gujarat,West,Tier 2,1383
+CUST_00518,Client Enterprise 518,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,1738
+CUST_00519,Client Enterprise 519,Automotive,Jaipur,Rajasthan,North,Tier 2,151
+CUST_00520,Client Enterprise 520,Retail FMCG,Hyderabad,Telangana,South,Tier 1,985
+CUST_00521,Client Enterprise 521,Electronics,Patna,Bihar,East,Tier 2,1166
+CUST_00522,Client Enterprise 522,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,611
+CUST_00523,Client Enterprise 523,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,1883
+CUST_00524,Client Enterprise 524,Electronics,Mysuru,Karnataka,South,Tier 2,1677
+CUST_00525,Client Enterprise 525,Electronics,Noida,Uttar Pradesh,North,Tier 1,2169
+CUST_00526,Client Enterprise 526,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,415
+CUST_00527,Client Enterprise 527,Automotive,Nagpur,Maharashtra,West,Tier 2,1906
+CUST_00528,Client Enterprise 528,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,438
+CUST_00529,Client Enterprise 529,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,1878
+CUST_00530,Client Enterprise 530,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1830
+CUST_00531,Client Enterprise 531,Automotive,Thiruvananthapuram,Kerala,South,Tier 2,1779
+CUST_00532,Client Enterprise 532,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,823
+CUST_00533,Client Enterprise 533,Industrial Heavy,Guwahati,Assam,East,Tier 3,2004
+CUST_00534,Client Enterprise 534,Retail FMCG,Kolkata,West Bengal,East,Tier 1,480
+CUST_00535,Client Enterprise 535,Automotive,Ahmedabad,Gujarat,West,Tier 1,1116
+CUST_00536,Client Enterprise 536,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,1760
+CUST_00537,Client Enterprise 537,Automotive,Delhi,Delhi,North,Tier 1,1741
+CUST_00538,Client Enterprise 538,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,1027
+CUST_00539,Client Enterprise 539,Electronics,Mumbai,Maharashtra,West,Tier 1,432
+CUST_00540,Client Enterprise 540,Automotive,Delhi,Delhi,North,Tier 1,2293
+CUST_00541,Client Enterprise 541,Electronics,Delhi,Delhi,North,Tier 1,1551
+CUST_00542,Client Enterprise 542,Electronics,Pune,Maharashtra,West,Tier 1,1087
+CUST_00543,Client Enterprise 543,Electronics,Salem,Tamil Nadu,South,Tier 2,1168
+CUST_00544,Client Enterprise 544,Electronics,Hyderabad,Telangana,South,Tier 1,2587
+CUST_00545,Client Enterprise 545,Automotive,Bengaluru,Karnataka,South,Tier 1,845
+CUST_00546,Client Enterprise 546,Pharmaceuticals,Patna,Bihar,East,Tier 2,2020
+CUST_00547,Client Enterprise 547,Industrial Heavy,Patna,Bihar,East,Tier 2,2493
+CUST_00548,Client Enterprise 548,Industrial Heavy,Surat,Gujarat,West,Tier 2,1443
+CUST_00549,Client Enterprise 549,Retail FMCG,Chandigarh,Punjab,North,Tier 2,738
+CUST_00550,Client Enterprise 550,Automotive,Surat,Gujarat,West,Tier 2,2040
+CUST_00551,Client Enterprise 551,Retail FMCG,Surat,Gujarat,West,Tier 2,1245
+CUST_00552,Client Enterprise 552,Automotive,Gurugram,Haryana,North,Tier 1,1561
+CUST_00553,Client Enterprise 553,Automotive,Delhi,Delhi,North,Tier 1,1391
+CUST_00554,Client Enterprise 554,Pharmaceuticals,Surat,Gujarat,West,Tier 2,274
+CUST_00555,Client Enterprise 555,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,1295
+CUST_00556,Client Enterprise 556,Automotive,Madurai,Tamil Nadu,South,Tier 2,2553
+CUST_00557,Client Enterprise 557,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2015
+CUST_00558,Client Enterprise 558,Industrial Heavy,Gurugram,Haryana,North,Tier 1,288
+CUST_00559,Client Enterprise 559,Industrial Heavy,Surat,Gujarat,West,Tier 2,891
+CUST_00560,Client Enterprise 560,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,2068
+CUST_00561,Client Enterprise 561,Electronics,Delhi,Delhi,North,Tier 1,373
+CUST_00562,Client Enterprise 562,Automotive,Surat,Gujarat,West,Tier 2,1526
+CUST_00563,Client Enterprise 563,Automotive,Kolkata,West Bengal,East,Tier 1,2186
+CUST_00564,Client Enterprise 564,Electronics,Chandigarh,Punjab,North,Tier 2,280
+CUST_00565,Client Enterprise 565,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,1919
+CUST_00566,Client Enterprise 566,Industrial Heavy,Delhi,Delhi,North,Tier 1,770
+CUST_00567,Client Enterprise 567,Retail FMCG,Pune,Maharashtra,West,Tier 1,1278
+CUST_00568,Client Enterprise 568,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,1505
+CUST_00569,Client Enterprise 569,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,334
+CUST_00570,Client Enterprise 570,Retail FMCG,Guwahati,Assam,East,Tier 3,389
+CUST_00571,Client Enterprise 571,Automotive,Mumbai,Maharashtra,West,Tier 1,2405
+CUST_00572,Client Enterprise 572,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,1283
+CUST_00573,Client Enterprise 573,Industrial Heavy,Kochi,Kerala,South,Tier 2,735
+CUST_00574,Client Enterprise 574,Automotive,Mumbai,Maharashtra,West,Tier 1,2506
+CUST_00575,Client Enterprise 575,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,1552
+CUST_00576,Client Enterprise 576,Pharmaceuticals,Thiruvananthapuram,Kerala,South,Tier 2,648
+CUST_00577,Client Enterprise 577,Automotive,Jaipur,Rajasthan,North,Tier 2,1388
+CUST_00578,Client Enterprise 578,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,1465
+CUST_00579,Client Enterprise 579,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,502
+CUST_00580,Client Enterprise 580,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,2202
+CUST_00581,Client Enterprise 581,Automotive,Pune,Maharashtra,West,Tier 1,1605
+CUST_00582,Client Enterprise 582,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,997
+CUST_00583,Client Enterprise 583,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,906
+CUST_00584,Client Enterprise 584,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,754
+CUST_00585,Client Enterprise 585,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,534
+CUST_00586,Client Enterprise 586,Industrial Heavy,Delhi,Delhi,North,Tier 1,2276
+CUST_00587,Client Enterprise 587,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,656
+CUST_00588,Client Enterprise 588,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,751
+CUST_00589,Client Enterprise 589,Electronics,Mysuru,Karnataka,South,Tier 2,798
+CUST_00590,Client Enterprise 590,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,298
+CUST_00591,Client Enterprise 591,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,1092
+CUST_00592,Client Enterprise 592,Industrial Heavy,Surat,Gujarat,West,Tier 2,1287
+CUST_00593,Client Enterprise 593,Pharmaceuticals,Patna,Bihar,East,Tier 2,1078
+CUST_00594,Client Enterprise 594,Electronics,Noida,Uttar Pradesh,North,Tier 1,1387
+CUST_00595,Client Enterprise 595,Pharmaceuticals,Guwahati,Assam,East,Tier 3,914
+CUST_00596,Client Enterprise 596,Industrial Heavy,Pune,Maharashtra,West,Tier 1,1924
+CUST_00597,Client Enterprise 597,Retail FMCG,Surat,Gujarat,West,Tier 2,1684
+CUST_00598,Client Enterprise 598,Industrial Heavy,Delhi,Delhi,North,Tier 1,1834
+CUST_00599,Client Enterprise 599,Electronics,Mysuru,Karnataka,South,Tier 2,2596
+CUST_00600,Client Enterprise 600,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,333
+CUST_00601,Client Enterprise 601,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,1640
+CUST_00602,Client Enterprise 602,Automotive,Noida,Uttar Pradesh,North,Tier 1,2233
+CUST_00603,Client Enterprise 603,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,463
+CUST_00604,Client Enterprise 604,Electronics,Patna,Bihar,East,Tier 2,1237
+CUST_00605,Client Enterprise 605,Industrial Heavy,Surat,Gujarat,West,Tier 2,723
+CUST_00606,Client Enterprise 606,Automotive,Ahmedabad,Gujarat,West,Tier 1,1029
+CUST_00607,Client Enterprise 607,Retail FMCG,Surat,Gujarat,West,Tier 2,229
+CUST_00608,Client Enterprise 608,Automotive,Ahmedabad,Gujarat,West,Tier 1,1743
+CUST_00609,Client Enterprise 609,Retail FMCG,Delhi,Delhi,North,Tier 1,1085
+CUST_00610,Client Enterprise 610,Automotive,Nagpur,Maharashtra,West,Tier 2,1655
+CUST_00611,Client Enterprise 611,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1425
+CUST_00612,Client Enterprise 612,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,718
+CUST_00613,Client Enterprise 613,Automotive,Bengaluru,Karnataka,South,Tier 1,1295
+CUST_00614,Client Enterprise 614,Electronics,Vadodara,Gujarat,West,Tier 2,2041
+CUST_00615,Client Enterprise 615,Industrial Heavy,Surat,Gujarat,West,Tier 2,141
+CUST_00616,Client Enterprise 616,Automotive,Madurai,Tamil Nadu,South,Tier 2,1168
+CUST_00617,Client Enterprise 617,Electronics,Hyderabad,Telangana,South,Tier 1,2367
+CUST_00618,Client Enterprise 618,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,2281
+CUST_00619,Client Enterprise 619,Automotive,Ahmedabad,Gujarat,West,Tier 1,1300
+CUST_00620,Client Enterprise 620,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,619
+CUST_00621,Client Enterprise 621,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,1839
+CUST_00622,Client Enterprise 622,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1992
+CUST_00623,Client Enterprise 623,Automotive,Madurai,Tamil Nadu,South,Tier 2,2167
+CUST_00624,Client Enterprise 624,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,187
+CUST_00625,Client Enterprise 625,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,2475
+CUST_00626,Client Enterprise 626,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,1313
+CUST_00627,Client Enterprise 627,Automotive,Ahmedabad,Gujarat,West,Tier 1,1565
+CUST_00628,Client Enterprise 628,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,1826
+CUST_00629,Client Enterprise 629,Automotive,Mysuru,Karnataka,South,Tier 2,2264
+CUST_00630,Client Enterprise 630,Automotive,Pune,Maharashtra,West,Tier 1,2274
+CUST_00631,Client Enterprise 631,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,2199
+CUST_00632,Client Enterprise 632,Automotive,Noida,Uttar Pradesh,North,Tier 1,1719
+CUST_00633,Client Enterprise 633,Automotive,Vadodara,Gujarat,West,Tier 2,1704
+CUST_00634,Client Enterprise 634,Retail FMCG,Pune,Maharashtra,West,Tier 1,186
+CUST_00635,Client Enterprise 635,Automotive,Pune,Maharashtra,West,Tier 1,1532
+CUST_00636,Client Enterprise 636,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,2503
+CUST_00637,Client Enterprise 637,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,666
+CUST_00638,Client Enterprise 638,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2356
+CUST_00639,Client Enterprise 639,Electronics,Mumbai,Maharashtra,West,Tier 1,2023
+CUST_00640,Client Enterprise 640,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,866
+CUST_00641,Client Enterprise 641,Electronics,Guwahati,Assam,East,Tier 3,378
+CUST_00642,Client Enterprise 642,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,271
+CUST_00643,Client Enterprise 643,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,299
+CUST_00644,Client Enterprise 644,Electronics,Guwahati,Assam,East,Tier 3,291
+CUST_00645,Client Enterprise 645,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,2231
+CUST_00646,Client Enterprise 646,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,2059
+CUST_00647,Client Enterprise 647,Automotive,Kochi,Kerala,South,Tier 2,902
+CUST_00648,Client Enterprise 648,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,315
+CUST_00649,Client Enterprise 649,Retail FMCG,Chandigarh,Punjab,North,Tier 2,1239
+CUST_00650,Client Enterprise 650,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1909
+CUST_00651,Client Enterprise 651,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,1703
+CUST_00652,Client Enterprise 652,Electronics,Mumbai,Maharashtra,West,Tier 1,2152
+CUST_00653,Client Enterprise 653,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1624
+CUST_00654,Client Enterprise 654,Industrial Heavy,Guwahati,Assam,East,Tier 3,1212
+CUST_00655,Client Enterprise 655,Automotive,Guwahati,Assam,East,Tier 3,1858
+CUST_00656,Client Enterprise 656,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,2587
+CUST_00657,Client Enterprise 657,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,1323
+CUST_00658,Client Enterprise 658,Automotive,Mumbai,Maharashtra,West,Tier 1,447
+CUST_00659,Client Enterprise 659,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1375
+CUST_00660,Client Enterprise 660,Industrial Heavy,Surat,Gujarat,West,Tier 2,1865
+CUST_00661,Client Enterprise 661,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1559
+CUST_00662,Client Enterprise 662,Automotive,Surat,Gujarat,West,Tier 2,1564
+CUST_00663,Client Enterprise 663,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1244
+CUST_00664,Client Enterprise 664,Automotive,Chandigarh,Punjab,North,Tier 2,427
+CUST_00665,Client Enterprise 665,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,1608
+CUST_00666,Client Enterprise 666,Electronics,Delhi,Delhi,North,Tier 1,247
+CUST_00667,Client Enterprise 667,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1914
+CUST_00668,Client Enterprise 668,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,395
+CUST_00669,Client Enterprise 669,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,1603
+CUST_00670,Client Enterprise 670,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,252
+CUST_00671,Client Enterprise 671,Electronics,Jaipur,Rajasthan,North,Tier 2,1962
+CUST_00672,Client Enterprise 672,Retail FMCG,Pune,Maharashtra,West,Tier 1,1938
+CUST_00673,Client Enterprise 673,Automotive,Patna,Bihar,East,Tier 2,2470
+CUST_00674,Client Enterprise 674,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1623
+CUST_00675,Client Enterprise 675,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1261
+CUST_00676,Client Enterprise 676,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,226
+CUST_00677,Client Enterprise 677,Electronics,Bhubaneswar,Odisha,East,Tier 2,2164
+CUST_00678,Client Enterprise 678,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2420
+CUST_00679,Client Enterprise 679,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1186
+CUST_00680,Client Enterprise 680,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,998
+CUST_00681,Client Enterprise 681,Retail FMCG,Jaipur,Rajasthan,North,Tier 2,2131
+CUST_00682,Client Enterprise 682,Automotive,Hyderabad,Telangana,South,Tier 1,675
+CUST_00683,Client Enterprise 683,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,827
+CUST_00684,Client Enterprise 684,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,479
+CUST_00685,Client Enterprise 685,Retail FMCG,Guwahati,Assam,East,Tier 3,1543
+CUST_00686,Client Enterprise 686,Automotive,Kolkata,West Bengal,East,Tier 1,2372
+CUST_00687,Client Enterprise 687,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,1348
+CUST_00688,Client Enterprise 688,Electronics,Mysuru,Karnataka,South,Tier 2,1600
+CUST_00689,Client Enterprise 689,Electronics,Delhi,Delhi,North,Tier 1,617
+CUST_00690,Client Enterprise 690,Electronics,Hyderabad,Telangana,South,Tier 1,1089
+CUST_00691,Client Enterprise 691,Pharmaceuticals,Guwahati,Assam,East,Tier 3,227
+CUST_00692,Client Enterprise 692,Industrial Heavy,Pune,Maharashtra,West,Tier 1,2464
+CUST_00693,Client Enterprise 693,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,2379
+CUST_00694,Client Enterprise 694,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,473
+CUST_00695,Client Enterprise 695,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,1750
+CUST_00696,Client Enterprise 696,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,2273
+CUST_00697,Client Enterprise 697,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,2474
+CUST_00698,Client Enterprise 698,Electronics,Madurai,Tamil Nadu,South,Tier 2,1418
+CUST_00699,Client Enterprise 699,Automotive,Chandigarh,Punjab,North,Tier 2,1963
+CUST_00700,Client Enterprise 700,Industrial Heavy,Surat,Gujarat,West,Tier 2,1531
+CUST_00701,Client Enterprise 701,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,2527
+CUST_00702,Client Enterprise 702,Electronics,Mysuru,Karnataka,South,Tier 2,1892
+CUST_00703,Client Enterprise 703,Automotive,Delhi,Delhi,North,Tier 1,628
+CUST_00704,Client Enterprise 704,Electronics,Delhi,Delhi,North,Tier 1,1365
+CUST_00705,Client Enterprise 705,Electronics,Mysuru,Karnataka,South,Tier 2,1441
+CUST_00706,Client Enterprise 706,Electronics,Kolkata,West Bengal,East,Tier 1,1537
+CUST_00707,Client Enterprise 707,Retail FMCG,Delhi,Delhi,North,Tier 1,443
+CUST_00708,Client Enterprise 708,Electronics,Kochi,Kerala,South,Tier 2,2376
+CUST_00709,Client Enterprise 709,Electronics,Kochi,Kerala,South,Tier 2,1360
+CUST_00710,Client Enterprise 710,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,502
+CUST_00711,Client Enterprise 711,Electronics,Delhi,Delhi,North,Tier 1,2544
+CUST_00712,Client Enterprise 712,Electronics,Gurugram,Haryana,North,Tier 1,821
+CUST_00713,Client Enterprise 713,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,2598
+CUST_00714,Client Enterprise 714,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,288
+CUST_00715,Client Enterprise 715,Automotive,Chennai,Tamil Nadu,South,Tier 1,306
+CUST_00716,Client Enterprise 716,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1204
+CUST_00717,Client Enterprise 717,Electronics,Chandigarh,Punjab,North,Tier 2,2463
+CUST_00718,Client Enterprise 718,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,244
+CUST_00719,Client Enterprise 719,Industrial Heavy,Vadodara,Gujarat,West,Tier 2,1306
+CUST_00720,Client Enterprise 720,Retail FMCG,Chandigarh,Punjab,North,Tier 2,2098
+CUST_00721,Client Enterprise 721,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,1338
+CUST_00722,Client Enterprise 722,Automotive,Surat,Gujarat,West,Tier 2,365
+CUST_00723,Client Enterprise 723,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1822
+CUST_00724,Client Enterprise 724,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,955
+CUST_00725,Client Enterprise 725,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,708
+CUST_00726,Client Enterprise 726,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1534
+CUST_00727,Client Enterprise 727,Electronics,Nagpur,Maharashtra,West,Tier 2,1637
+CUST_00728,Client Enterprise 728,Industrial Heavy,Delhi,Delhi,North,Tier 1,554
+CUST_00729,Client Enterprise 729,Electronics,Mumbai,Maharashtra,West,Tier 1,2030
+CUST_00730,Client Enterprise 730,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1961
+CUST_00731,Client Enterprise 731,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,516
+CUST_00732,Client Enterprise 732,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,1693
+CUST_00733,Client Enterprise 733,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1136
+CUST_00734,Client Enterprise 734,Retail FMCG,Mysuru,Karnataka,South,Tier 2,2486
+CUST_00735,Client Enterprise 735,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,897
+CUST_00736,Client Enterprise 736,Electronics,Patna,Bihar,East,Tier 2,2160
+CUST_00737,Client Enterprise 737,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2162
+CUST_00738,Client Enterprise 738,Pharmaceuticals,Thiruvananthapuram,Kerala,South,Tier 2,214
+CUST_00739,Client Enterprise 739,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,2190
+CUST_00740,Client Enterprise 740,Electronics,Surat,Gujarat,West,Tier 2,1001
+CUST_00741,Client Enterprise 741,Retail FMCG,Gurugram,Haryana,North,Tier 1,319
+CUST_00742,Client Enterprise 742,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2147
+CUST_00743,Client Enterprise 743,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1290
+CUST_00744,Client Enterprise 744,Automotive,Noida,Uttar Pradesh,North,Tier 1,560
+CUST_00745,Client Enterprise 745,Electronics,Ahmedabad,Gujarat,West,Tier 1,1203
+CUST_00746,Client Enterprise 746,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,1771
+CUST_00747,Client Enterprise 747,Automotive,Pune,Maharashtra,West,Tier 1,1760
+CUST_00748,Client Enterprise 748,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2421
+CUST_00749,Client Enterprise 749,Retail FMCG,Hyderabad,Telangana,South,Tier 1,2386
+CUST_00750,Client Enterprise 750,Automotive,Thiruvananthapuram,Kerala,South,Tier 2,1702
+CUST_00751,Client Enterprise 751,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2372
+CUST_00752,Client Enterprise 752,Industrial Heavy,Kochi,Kerala,South,Tier 2,606
+CUST_00753,Client Enterprise 753,Automotive,Bengaluru,Karnataka,South,Tier 1,1733
+CUST_00754,Client Enterprise 754,Retail FMCG,Pune,Maharashtra,West,Tier 1,2404
+CUST_00755,Client Enterprise 755,Electronics,Pune,Maharashtra,West,Tier 1,935
+CUST_00756,Client Enterprise 756,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1764
+CUST_00757,Client Enterprise 757,Automotive,Delhi,Delhi,North,Tier 1,305
+CUST_00758,Client Enterprise 758,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,1484
+CUST_00759,Client Enterprise 759,Pharmaceuticals,Guwahati,Assam,East,Tier 3,2247
+CUST_00760,Client Enterprise 760,Electronics,Surat,Gujarat,West,Tier 2,2231
+CUST_00761,Client Enterprise 761,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1424
+CUST_00762,Client Enterprise 762,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1345
+CUST_00763,Client Enterprise 763,Retail FMCG,Gurugram,Haryana,North,Tier 1,2197
+CUST_00764,Client Enterprise 764,Industrial Heavy,Delhi,Delhi,North,Tier 1,2126
+CUST_00765,Client Enterprise 765,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,1347
+CUST_00766,Client Enterprise 766,Automotive,Vadodara,Gujarat,West,Tier 2,1628
+CUST_00767,Client Enterprise 767,Automotive,Mumbai,Maharashtra,West,Tier 1,1826
+CUST_00768,Client Enterprise 768,Retail FMCG,Gurugram,Haryana,North,Tier 1,229
+CUST_00769,Client Enterprise 769,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1207
+CUST_00770,Client Enterprise 770,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,2485
+CUST_00771,Client Enterprise 771,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,2510
+CUST_00772,Client Enterprise 772,Electronics,Vadodara,Gujarat,West,Tier 2,2267
+CUST_00773,Client Enterprise 773,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,1677
+CUST_00774,Client Enterprise 774,Electronics,Bengaluru,Karnataka,South,Tier 1,249
+CUST_00775,Client Enterprise 775,Automotive,Gurugram,Haryana,North,Tier 1,901
+CUST_00776,Client Enterprise 776,Pharmaceuticals,Chennai,Tamil Nadu,South,Tier 1,1404
+CUST_00777,Client Enterprise 777,Electronics,Ahmedabad,Gujarat,West,Tier 1,1811
+CUST_00778,Client Enterprise 778,Electronics,Kolkata,West Bengal,East,Tier 1,1800
+CUST_00779,Client Enterprise 779,Industrial Heavy,Delhi,Delhi,North,Tier 1,2051
+CUST_00780,Client Enterprise 780,Automotive,Bhubaneswar,Odisha,East,Tier 2,685
+CUST_00781,Client Enterprise 781,Electronics,Delhi,Delhi,North,Tier 1,2417
+CUST_00782,Client Enterprise 782,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,2272
+CUST_00783,Client Enterprise 783,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,829
+CUST_00784,Client Enterprise 784,Industrial Heavy,Surat,Gujarat,West,Tier 2,1522
+CUST_00785,Client Enterprise 785,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,1202
+CUST_00786,Client Enterprise 786,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,907
+CUST_00787,Client Enterprise 787,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,2405
+CUST_00788,Client Enterprise 788,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,1339
+CUST_00789,Client Enterprise 789,Retail FMCG,Patna,Bihar,East,Tier 2,969
+CUST_00790,Client Enterprise 790,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1418
+CUST_00791,Client Enterprise 791,Retail FMCG,Vadodara,Gujarat,West,Tier 2,2415
+CUST_00792,Client Enterprise 792,Retail FMCG,Guwahati,Assam,East,Tier 3,1298
+CUST_00793,Client Enterprise 793,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,2344
+CUST_00794,Client Enterprise 794,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,1533
+CUST_00795,Client Enterprise 795,Electronics,Patna,Bihar,East,Tier 2,1309
+CUST_00796,Client Enterprise 796,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,443
+CUST_00797,Client Enterprise 797,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,1170
+CUST_00798,Client Enterprise 798,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,996
+CUST_00799,Client Enterprise 799,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,1230
+CUST_00800,Client Enterprise 800,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,682
+CUST_00801,Client Enterprise 801,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,2523
+CUST_00802,Client Enterprise 802,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,327
+CUST_00803,Client Enterprise 803,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,1044
+CUST_00804,Client Enterprise 804,Electronics,Chandigarh,Punjab,North,Tier 2,335
+CUST_00805,Client Enterprise 805,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1472
+CUST_00806,Client Enterprise 806,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,531
+CUST_00807,Client Enterprise 807,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,141
+CUST_00808,Client Enterprise 808,Electronics,Noida,Uttar Pradesh,North,Tier 1,1786
+CUST_00809,Client Enterprise 809,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,2075
+CUST_00810,Client Enterprise 810,Electronics,Chandigarh,Punjab,North,Tier 2,1296
+CUST_00811,Client Enterprise 811,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,362
+CUST_00812,Client Enterprise 812,Automotive,Patna,Bihar,East,Tier 2,2471
+CUST_00813,Client Enterprise 813,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,272
+CUST_00814,Client Enterprise 814,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,840
+CUST_00815,Client Enterprise 815,Pharmaceuticals,Coimbatore,Tamil Nadu,South,Tier 2,2149
+CUST_00816,Client Enterprise 816,Retail FMCG,Mysuru,Karnataka,South,Tier 2,273
+CUST_00817,Client Enterprise 817,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,2446
+CUST_00818,Client Enterprise 818,Automotive,Jaipur,Rajasthan,North,Tier 2,1492
+CUST_00819,Client Enterprise 819,Pharmaceuticals,Thiruvananthapuram,Kerala,South,Tier 2,2345
+CUST_00820,Client Enterprise 820,Pharmaceuticals,Delhi,Delhi,North,Tier 1,669
+CUST_00821,Client Enterprise 821,Pharmaceuticals,Delhi,Delhi,North,Tier 1,1237
+CUST_00822,Client Enterprise 822,Automotive,Hyderabad,Telangana,South,Tier 1,1474
+CUST_00823,Client Enterprise 823,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1173
+CUST_00824,Client Enterprise 824,Electronics,Kolkata,West Bengal,East,Tier 1,177
+CUST_00825,Client Enterprise 825,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,1328
+CUST_00826,Client Enterprise 826,Electronics,Gurugram,Haryana,North,Tier 1,838
+CUST_00827,Client Enterprise 827,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1871
+CUST_00828,Client Enterprise 828,Retail FMCG,Delhi,Delhi,North,Tier 1,475
+CUST_00829,Client Enterprise 829,Automotive,Nagpur,Maharashtra,West,Tier 2,876
+CUST_00830,Client Enterprise 830,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,1445
+CUST_00831,Client Enterprise 831,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1188
+CUST_00832,Client Enterprise 832,Electronics,Nagpur,Maharashtra,West,Tier 2,1949
+CUST_00833,Client Enterprise 833,Retail FMCG,Patna,Bihar,East,Tier 2,1470
+CUST_00834,Client Enterprise 834,Industrial Heavy,Thiruvananthapuram,Kerala,South,Tier 2,2466
+CUST_00835,Client Enterprise 835,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,1592
+CUST_00836,Client Enterprise 836,Electronics,Kolkata,West Bengal,East,Tier 1,374
+CUST_00837,Client Enterprise 837,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,2026
+CUST_00838,Client Enterprise 838,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,1780
+CUST_00839,Client Enterprise 839,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,1393
+CUST_00840,Client Enterprise 840,Automotive,Kolkata,West Bengal,East,Tier 1,1328
+CUST_00841,Client Enterprise 841,Industrial Heavy,Pune,Maharashtra,West,Tier 1,1024
+CUST_00842,Client Enterprise 842,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2078
+CUST_00843,Client Enterprise 843,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,1650
+CUST_00844,Client Enterprise 844,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,2048
+CUST_00845,Client Enterprise 845,Industrial Heavy,Patna,Bihar,East,Tier 2,1014
+CUST_00846,Client Enterprise 846,Electronics,Patna,Bihar,East,Tier 2,2560
+CUST_00847,Client Enterprise 847,Automotive,Guwahati,Assam,East,Tier 3,2272
+CUST_00848,Client Enterprise 848,Industrial Heavy,Surat,Gujarat,West,Tier 2,1601
+CUST_00849,Client Enterprise 849,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,579
+CUST_00850,Client Enterprise 850,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2190
+CUST_00851,Client Enterprise 851,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,2318
+CUST_00852,Client Enterprise 852,Electronics,Bengaluru,Karnataka,South,Tier 1,1463
+CUST_00853,Client Enterprise 853,Pharmaceuticals,Delhi,Delhi,North,Tier 1,596
+CUST_00854,Client Enterprise 854,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,2508
+CUST_00855,Client Enterprise 855,Automotive,Vadodara,Gujarat,West,Tier 2,2210
+CUST_00856,Client Enterprise 856,Automotive,Surat,Gujarat,West,Tier 2,1977
+CUST_00857,Client Enterprise 857,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1821
+CUST_00858,Client Enterprise 858,Industrial Heavy,Surat,Gujarat,West,Tier 2,356
+CUST_00859,Client Enterprise 859,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,1382
+CUST_00860,Client Enterprise 860,Automotive,Bhubaneswar,Odisha,East,Tier 2,1741
+CUST_00861,Client Enterprise 861,Automotive,Kochi,Kerala,South,Tier 2,1012
+CUST_00862,Client Enterprise 862,Automotive,Gurugram,Haryana,North,Tier 1,305
+CUST_00863,Client Enterprise 863,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,381
+CUST_00864,Client Enterprise 864,Automotive,Noida,Uttar Pradesh,North,Tier 1,402
+CUST_00865,Client Enterprise 865,Automotive,Vadodara,Gujarat,West,Tier 2,1295
+CUST_00866,Client Enterprise 866,Electronics,Ahmedabad,Gujarat,West,Tier 1,674
+CUST_00867,Client Enterprise 867,Pharmaceuticals,Patna,Bihar,East,Tier 2,1653
+CUST_00868,Client Enterprise 868,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,1666
+CUST_00869,Client Enterprise 869,Automotive,Nagpur,Maharashtra,West,Tier 2,2328
+CUST_00870,Client Enterprise 870,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,605
+CUST_00871,Client Enterprise 871,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,1729
+CUST_00872,Client Enterprise 872,Electronics,Delhi,Delhi,North,Tier 1,1032
+CUST_00873,Client Enterprise 873,Automotive,Chennai,Tamil Nadu,South,Tier 1,1342
+CUST_00874,Client Enterprise 874,Industrial Heavy,Surat,Gujarat,West,Tier 2,1857
+CUST_00875,Client Enterprise 875,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,1060
+CUST_00876,Client Enterprise 876,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,1537
+CUST_00877,Client Enterprise 877,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,892
+CUST_00878,Client Enterprise 878,Automotive,Bhubaneswar,Odisha,East,Tier 2,251
+CUST_00879,Client Enterprise 879,Pharmaceuticals,Guwahati,Assam,East,Tier 3,184
+CUST_00880,Client Enterprise 880,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,395
+CUST_00881,Client Enterprise 881,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,257
+CUST_00882,Client Enterprise 882,Industrial Heavy,Surat,Gujarat,West,Tier 2,319
+CUST_00883,Client Enterprise 883,Automotive,Visakhapatnam,Andhra Pradesh,South,Tier 2,1767
+CUST_00884,Client Enterprise 884,Electronics,Surat,Gujarat,West,Tier 2,2330
+CUST_00885,Client Enterprise 885,Automotive,Hyderabad,Telangana,South,Tier 1,693
+CUST_00886,Client Enterprise 886,Retail FMCG,Delhi,Delhi,North,Tier 1,1079
+CUST_00887,Client Enterprise 887,Industrial Heavy,Bhubaneswar,Odisha,East,Tier 2,1426
+CUST_00888,Client Enterprise 888,Industrial Heavy,Gurugram,Haryana,North,Tier 1,1433
+CUST_00889,Client Enterprise 889,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,706
+CUST_00890,Client Enterprise 890,Industrial Heavy,Lucknow,Uttar Pradesh,North,Tier 2,1025
+CUST_00891,Client Enterprise 891,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,1247
+CUST_00892,Client Enterprise 892,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,2543
+CUST_00893,Client Enterprise 893,Electronics,Bhubaneswar,Odisha,East,Tier 2,1869
+CUST_00894,Client Enterprise 894,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,312
+CUST_00895,Client Enterprise 895,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,2268
+CUST_00896,Client Enterprise 896,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,1792
+CUST_00897,Client Enterprise 897,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1661
+CUST_00898,Client Enterprise 898,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,2059
+CUST_00899,Client Enterprise 899,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,1351
+CUST_00900,Client Enterprise 900,Electronics,Kolkata,West Bengal,East,Tier 1,2016
+CUST_00901,Client Enterprise 901,Industrial Heavy,Coimbatore,Tamil Nadu,South,Tier 2,1810
+CUST_00902,Client Enterprise 902,Industrial Heavy,Ahmedabad,Gujarat,West,Tier 1,2290
+CUST_00903,Client Enterprise 903,Pharmaceuticals,Bengaluru,Karnataka,South,Tier 1,1114
+CUST_00904,Client Enterprise 904,Electronics,Kochi,Kerala,South,Tier 2,1472
+CUST_00905,Client Enterprise 905,Automotive,Chandigarh,Punjab,North,Tier 2,1962
+CUST_00906,Client Enterprise 906,Automotive,Pune,Maharashtra,West,Tier 1,2313
+CUST_00907,Client Enterprise 907,Electronics,Bhubaneswar,Odisha,East,Tier 2,331
+CUST_00908,Client Enterprise 908,Pharmaceuticals,Kochi,Kerala,South,Tier 2,2597
+CUST_00909,Client Enterprise 909,Automotive,Jaipur,Rajasthan,North,Tier 2,418
+CUST_00910,Client Enterprise 910,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,2409
+CUST_00911,Client Enterprise 911,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,975
+CUST_00912,Client Enterprise 912,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,182
+CUST_00913,Client Enterprise 913,Electronics,Hyderabad,Telangana,South,Tier 1,600
+CUST_00914,Client Enterprise 914,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,1113
+CUST_00915,Client Enterprise 915,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,957
+CUST_00916,Client Enterprise 916,Electronics,Nagpur,Maharashtra,West,Tier 2,2381
+CUST_00917,Client Enterprise 917,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1679
+CUST_00918,Client Enterprise 918,Industrial Heavy,Surat,Gujarat,West,Tier 2,1591
+CUST_00919,Client Enterprise 919,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,1593
+CUST_00920,Client Enterprise 920,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2028
+CUST_00921,Client Enterprise 921,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1431
+CUST_00922,Client Enterprise 922,Retail FMCG,Hyderabad,Telangana,South,Tier 1,1401
+CUST_00923,Client Enterprise 923,Automotive,Ahmedabad,Gujarat,West,Tier 1,2424
+CUST_00924,Client Enterprise 924,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,186
+CUST_00925,Client Enterprise 925,Industrial Heavy,Kochi,Kerala,South,Tier 2,2512
+CUST_00926,Client Enterprise 926,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1329
+CUST_00927,Client Enterprise 927,Electronics,Bengaluru,Karnataka,South,Tier 1,1471
+CUST_00928,Client Enterprise 928,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2453
+CUST_00929,Client Enterprise 929,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2375
+CUST_00930,Client Enterprise 930,Retail FMCG,Chandigarh,Punjab,North,Tier 2,1174
+CUST_00931,Client Enterprise 931,Pharmaceuticals,Patna,Bihar,East,Tier 2,2129
+CUST_00932,Client Enterprise 932,Electronics,Surat,Gujarat,West,Tier 2,1562
+CUST_00933,Client Enterprise 933,Electronics,Mysuru,Karnataka,South,Tier 2,2358
+CUST_00934,Client Enterprise 934,Electronics,Vadodara,Gujarat,West,Tier 2,2340
+CUST_00935,Client Enterprise 935,Automotive,Chandigarh,Punjab,North,Tier 2,2266
+CUST_00936,Client Enterprise 936,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,318
+CUST_00937,Client Enterprise 937,Automotive,Patna,Bihar,East,Tier 2,1809
+CUST_00938,Client Enterprise 938,Electronics,Bengaluru,Karnataka,South,Tier 1,398
+CUST_00939,Client Enterprise 939,Electronics,Kolkata,West Bengal,East,Tier 1,157
+CUST_00940,Client Enterprise 940,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,1987
+CUST_00941,Client Enterprise 941,Automotive,Pune,Maharashtra,West,Tier 1,2099
+CUST_00942,Client Enterprise 942,Pharmaceuticals,Lucknow,Uttar Pradesh,North,Tier 2,184
+CUST_00943,Client Enterprise 943,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,2379
+CUST_00944,Client Enterprise 944,Automotive,Ahmedabad,Gujarat,West,Tier 1,188
+CUST_00945,Client Enterprise 945,Retail FMCG,Delhi,Delhi,North,Tier 1,2314
+CUST_00946,Client Enterprise 946,Automotive,Thiruvananthapuram,Kerala,South,Tier 2,2177
+CUST_00947,Client Enterprise 947,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,854
+CUST_00948,Client Enterprise 948,Automotive,Salem,Tamil Nadu,South,Tier 2,2267
+CUST_00949,Client Enterprise 949,Electronics,Bengaluru,Karnataka,South,Tier 1,906
+CUST_00950,Client Enterprise 950,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1153
+CUST_00951,Client Enterprise 951,Retail FMCG,Pune,Maharashtra,West,Tier 1,1745
+CUST_00952,Client Enterprise 952,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,1783
+CUST_00953,Client Enterprise 953,Industrial Heavy,Surat,Gujarat,West,Tier 2,1116
+CUST_00954,Client Enterprise 954,Electronics,Kolkata,West Bengal,East,Tier 1,1348
+CUST_00955,Client Enterprise 955,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,249
+CUST_00956,Client Enterprise 956,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1673
+CUST_00957,Client Enterprise 957,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,2069
+CUST_00958,Client Enterprise 958,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,821
+CUST_00959,Client Enterprise 959,Pharmaceuticals,Madurai,Tamil Nadu,South,Tier 2,1897
+CUST_00960,Client Enterprise 960,Retail FMCG,Chandigarh,Punjab,North,Tier 2,2437
+CUST_00961,Client Enterprise 961,Industrial Heavy,Salem,Tamil Nadu,South,Tier 2,294
+CUST_00962,Client Enterprise 962,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,2441
+CUST_00963,Client Enterprise 963,Retail FMCG,Vadodara,Gujarat,West,Tier 2,310
+CUST_00964,Client Enterprise 964,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,2344
+CUST_00965,Client Enterprise 965,Automotive,Gurugram,Haryana,North,Tier 1,854
+CUST_00966,Client Enterprise 966,Automotive,Mumbai,Maharashtra,West,Tier 1,968
+CUST_00967,Client Enterprise 967,Electronics,Gurugram,Haryana,North,Tier 1,1751
+CUST_00968,Client Enterprise 968,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,785
+CUST_00969,Client Enterprise 969,Electronics,Gurugram,Haryana,North,Tier 1,2441
+CUST_00970,Client Enterprise 970,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,1478
+CUST_00971,Client Enterprise 971,Electronics,Nagpur,Maharashtra,West,Tier 2,441
+CUST_00972,Client Enterprise 972,Retail FMCG,Delhi,Delhi,North,Tier 1,339
+CUST_00973,Client Enterprise 973,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1070
+CUST_00974,Client Enterprise 974,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,2598
+CUST_00975,Client Enterprise 975,Industrial Heavy,Patna,Bihar,East,Tier 2,2559
+CUST_00976,Client Enterprise 976,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,241
+CUST_00977,Client Enterprise 977,Retail FMCG,Chandigarh,Punjab,North,Tier 2,1965
+CUST_00978,Client Enterprise 978,Electronics,Vadodara,Gujarat,West,Tier 2,1577
+CUST_00979,Client Enterprise 979,Pharmaceuticals,Noida,Uttar Pradesh,North,Tier 1,1888
+CUST_00980,Client Enterprise 980,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,1676
+CUST_00981,Client Enterprise 981,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,1329
+CUST_00982,Client Enterprise 982,Electronics,Guwahati,Assam,East,Tier 3,421
+CUST_00983,Client Enterprise 983,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,751
+CUST_00984,Client Enterprise 984,Electronics,Nagpur,Maharashtra,West,Tier 2,1715
+CUST_00985,Client Enterprise 985,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,556
+CUST_00986,Client Enterprise 986,Automotive,Madurai,Tamil Nadu,South,Tier 2,1382
+CUST_00987,Client Enterprise 987,Retail FMCG,Surat,Gujarat,West,Tier 2,1224
+CUST_00988,Client Enterprise 988,Electronics,Salem,Tamil Nadu,South,Tier 2,477
+CUST_00989,Client Enterprise 989,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1958
+CUST_00990,Client Enterprise 990,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,2218
+CUST_00991,Client Enterprise 991,Automotive,Ahmedabad,Gujarat,West,Tier 1,227
+CUST_00992,Client Enterprise 992,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,2390
+CUST_00993,Client Enterprise 993,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,2569
+CUST_00994,Client Enterprise 994,Retail FMCG,Guwahati,Assam,East,Tier 3,1697
+CUST_00995,Client Enterprise 995,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,1814
+CUST_00996,Client Enterprise 996,Automotive,Nagpur,Maharashtra,West,Tier 2,2411
+CUST_00997,Client Enterprise 997,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,2254
+CUST_00998,Client Enterprise 998,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,814
+CUST_00999,Client Enterprise 999,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1353
+CUST_01000,Client Enterprise 1000,Pharmaceuticals,Kochi,Kerala,South,Tier 2,717
+CUST_01001,Client Enterprise 1001,Electronics,Madurai,Tamil Nadu,South,Tier 2,1900
+CUST_01002,Client Enterprise 1002,Pharmaceuticals,Kochi,Kerala,South,Tier 2,1347
+CUST_01003,Client Enterprise 1003,Automotive,Vadodara,Gujarat,West,Tier 2,1599
+CUST_01004,Client Enterprise 1004,Electronics,Kochi,Kerala,South,Tier 2,2150
+CUST_01005,Client Enterprise 1005,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,920
+CUST_01006,Client Enterprise 1006,Automotive,Surat,Gujarat,West,Tier 2,674
+CUST_01007,Client Enterprise 1007,Automotive,Thiruvananthapuram,Kerala,South,Tier 2,1740
+CUST_01008,Client Enterprise 1008,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,1676
+CUST_01009,Client Enterprise 1009,Retail FMCG,Guwahati,Assam,East,Tier 3,1923
+CUST_01010,Client Enterprise 1010,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,2554
+CUST_01011,Client Enterprise 1011,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1433
+CUST_01012,Client Enterprise 1012,Electronics,Jaipur,Rajasthan,North,Tier 2,2082
+CUST_01013,Client Enterprise 1013,Electronics,Mumbai,Maharashtra,West,Tier 1,1751
+CUST_01014,Client Enterprise 1014,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,2131
+CUST_01015,Client Enterprise 1015,Electronics,Gurugram,Haryana,North,Tier 1,1454
+CUST_01016,Client Enterprise 1016,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1729
+CUST_01017,Client Enterprise 1017,Automotive,Pune,Maharashtra,West,Tier 1,2429
+CUST_01018,Client Enterprise 1018,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,2354
+CUST_01019,Client Enterprise 1019,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,230
+CUST_01020,Client Enterprise 1020,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,978
+CUST_01021,Client Enterprise 1021,Retail FMCG,Surat,Gujarat,West,Tier 2,403
+CUST_01022,Client Enterprise 1022,Pharmaceuticals,Guwahati,Assam,East,Tier 3,2165
+CUST_01023,Client Enterprise 1023,Retail FMCG,Bengaluru,Karnataka,South,Tier 1,1111
+CUST_01024,Client Enterprise 1024,Electronics,Kochi,Kerala,South,Tier 2,1853
+CUST_01025,Client Enterprise 1025,Pharmaceuticals,Guwahati,Assam,East,Tier 3,422
+CUST_01026,Client Enterprise 1026,Industrial Heavy,Surat,Gujarat,West,Tier 2,2082
+CUST_01027,Client Enterprise 1027,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,2308
+CUST_01028,Client Enterprise 1028,Pharmaceuticals,Delhi,Delhi,North,Tier 1,2346
+CUST_01029,Client Enterprise 1029,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,2319
+CUST_01030,Client Enterprise 1030,Automotive,Jaipur,Rajasthan,North,Tier 2,567
+CUST_01031,Client Enterprise 1031,Electronics,Patna,Bihar,East,Tier 2,1574
+CUST_01032,Client Enterprise 1032,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,301
+CUST_01033,Client Enterprise 1033,Pharmaceuticals,Gurugram,Haryana,North,Tier 1,1478
+CUST_01034,Client Enterprise 1034,Pharmaceuticals,Guwahati,Assam,East,Tier 3,553
+CUST_01035,Client Enterprise 1035,Automotive,Chennai,Tamil Nadu,South,Tier 1,1179
+CUST_01036,Client Enterprise 1036,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,2244
+CUST_01037,Client Enterprise 1037,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,2476
+CUST_01038,Client Enterprise 1038,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,1652
+CUST_01039,Client Enterprise 1039,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,2530
+CUST_01040,Client Enterprise 1040,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,737
+CUST_01041,Client Enterprise 1041,Automotive,Pune,Maharashtra,West,Tier 1,2097
+CUST_01042,Client Enterprise 1042,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1823
+CUST_01043,Client Enterprise 1043,Automotive,Madurai,Tamil Nadu,South,Tier 2,700
+CUST_01044,Client Enterprise 1044,Retail FMCG,Pune,Maharashtra,West,Tier 1,1525
+CUST_01045,Client Enterprise 1045,Electronics,Surat,Gujarat,West,Tier 2,2254
+CUST_01046,Client Enterprise 1046,Retail FMCG,Vadodara,Gujarat,West,Tier 2,2070
+CUST_01047,Client Enterprise 1047,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,1973
+CUST_01048,Client Enterprise 1048,Automotive,Mumbai,Maharashtra,West,Tier 1,1349
+CUST_01049,Client Enterprise 1049,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,212
+CUST_01050,Client Enterprise 1050,Automotive,Mumbai,Maharashtra,West,Tier 1,793
+CUST_01051,Client Enterprise 1051,Electronics,Bhubaneswar,Odisha,East,Tier 2,2233
+CUST_01052,Client Enterprise 1052,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,775
+CUST_01053,Client Enterprise 1053,Industrial Heavy,Mumbai,Maharashtra,West,Tier 1,1866
+CUST_01054,Client Enterprise 1054,Electronics,Surat,Gujarat,West,Tier 2,1779
+CUST_01055,Client Enterprise 1055,Electronics,Chandigarh,Punjab,North,Tier 2,883
+CUST_01056,Client Enterprise 1056,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,1740
+CUST_01057,Client Enterprise 1057,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,928
+CUST_01058,Client Enterprise 1058,Industrial Heavy,Surat,Gujarat,West,Tier 2,1879
+CUST_01059,Client Enterprise 1059,Automotive,Nagpur,Maharashtra,West,Tier 2,999
+CUST_01060,Client Enterprise 1060,Retail FMCG,Hyderabad,Telangana,South,Tier 1,376
+CUST_01061,Client Enterprise 1061,Automotive,Gurugram,Haryana,North,Tier 1,2319
+CUST_01062,Client Enterprise 1062,Retail FMCG,Mysuru,Karnataka,South,Tier 2,1455
+CUST_01063,Client Enterprise 1063,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,586
+CUST_01064,Client Enterprise 1064,Pharmaceuticals,Kochi,Kerala,South,Tier 2,2281
+CUST_01065,Client Enterprise 1065,Retail FMCG,Chandigarh,Punjab,North,Tier 2,2565
+CUST_01066,Client Enterprise 1066,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,1727
+CUST_01067,Client Enterprise 1067,Automotive,Gurugram,Haryana,North,Tier 1,1545
+CUST_01068,Client Enterprise 1068,Pharmaceuticals,Pune,Maharashtra,West,Tier 1,826
+CUST_01069,Client Enterprise 1069,Retail FMCG,Lucknow,Uttar Pradesh,North,Tier 2,2537
+CUST_01070,Client Enterprise 1070,Electronics,Madurai,Tamil Nadu,South,Tier 2,1402
+CUST_01071,Client Enterprise 1071,Electronics,Salem,Tamil Nadu,South,Tier 2,1370
+CUST_01072,Client Enterprise 1072,Electronics,Salem,Tamil Nadu,South,Tier 2,1649
+CUST_01073,Client Enterprise 1073,Electronics,Kolkata,West Bengal,East,Tier 1,2212
+CUST_01074,Client Enterprise 1074,Pharmaceuticals,Nagpur,Maharashtra,West,Tier 2,2562
+CUST_01075,Client Enterprise 1075,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1691
+CUST_01076,Client Enterprise 1076,Electronics,Ahmedabad,Gujarat,West,Tier 1,2113
+CUST_01077,Client Enterprise 1077,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,829
+CUST_01078,Client Enterprise 1078,Electronics,Noida,Uttar Pradesh,North,Tier 1,2125
+CUST_01079,Client Enterprise 1079,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,886
+CUST_01080,Client Enterprise 1080,Pharmaceuticals,Mumbai,Maharashtra,West,Tier 1,339
+CUST_01081,Client Enterprise 1081,Automotive,Pune,Maharashtra,West,Tier 1,2104
+CUST_01082,Client Enterprise 1082,Electronics,Bengaluru,Karnataka,South,Tier 1,1692
+CUST_01083,Client Enterprise 1083,Industrial Heavy,Noida,Uttar Pradesh,North,Tier 1,2147
+CUST_01084,Client Enterprise 1084,Pharmaceuticals,Ahmedabad,Gujarat,West,Tier 1,1822
+CUST_01085,Client Enterprise 1085,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,2121
+CUST_01086,Client Enterprise 1086,Automotive,Mysuru,Karnataka,South,Tier 2,2435
+CUST_01087,Client Enterprise 1087,Electronics,Chennai,Tamil Nadu,South,Tier 1,1316
+CUST_01088,Client Enterprise 1088,Retail FMCG,Coimbatore,Tamil Nadu,South,Tier 2,1040
+CUST_01089,Client Enterprise 1089,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,808
+CUST_01090,Client Enterprise 1090,Pharmaceuticals,Patna,Bihar,East,Tier 2,2436
+CUST_01091,Client Enterprise 1091,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,2371
+CUST_01092,Client Enterprise 1092,Automotive,Delhi,Delhi,North,Tier 1,2465
+CUST_01093,Client Enterprise 1093,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,2344
+CUST_01094,Client Enterprise 1094,Industrial Heavy,Pune,Maharashtra,West,Tier 1,290
+CUST_01095,Client Enterprise 1095,Pharmaceuticals,Patna,Bihar,East,Tier 2,2357
+CUST_01096,Client Enterprise 1096,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,539
+CUST_01097,Client Enterprise 1097,Electronics,Bhubaneswar,Odisha,East,Tier 2,1339
+CUST_01098,Client Enterprise 1098,Pharmaceuticals,Coimbatore,Tamil Nadu,South,Tier 2,1196
+CUST_01099,Client Enterprise 1099,Automotive,Pune,Maharashtra,West,Tier 1,1918
+CUST_01100,Client Enterprise 1100,Electronics,Salem,Tamil Nadu,South,Tier 2,979
+CUST_01101,Client Enterprise 1101,Industrial Heavy,Guwahati,Assam,East,Tier 3,1556
+CUST_01102,Client Enterprise 1102,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,1873
+CUST_01103,Client Enterprise 1103,Industrial Heavy,Mysuru,Karnataka,South,Tier 2,690
+CUST_01104,Client Enterprise 1104,Electronics,Guwahati,Assam,East,Tier 3,967
+CUST_01105,Client Enterprise 1105,Automotive,Guwahati,Assam,East,Tier 3,2455
+CUST_01106,Client Enterprise 1106,Industrial Heavy,Pune,Maharashtra,West,Tier 1,1271
+CUST_01107,Client Enterprise 1107,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,809
+CUST_01108,Client Enterprise 1108,Retail FMCG,Mumbai,Maharashtra,West,Tier 1,1305
+CUST_01109,Client Enterprise 1109,Retail FMCG,Gurugram,Haryana,North,Tier 1,2227
+CUST_01110,Client Enterprise 1110,Automotive,Lucknow,Uttar Pradesh,North,Tier 2,675
+CUST_01111,Client Enterprise 1111,Pharmaceuticals,Patna,Bihar,East,Tier 2,362
+CUST_01112,Client Enterprise 1112,Electronics,Kochi,Kerala,South,Tier 2,663
+CUST_01113,Client Enterprise 1113,Electronics,Visakhapatnam,Andhra Pradesh,South,Tier 2,1439
+CUST_01114,Client Enterprise 1114,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2124
+CUST_01115,Client Enterprise 1115,Industrial Heavy,Bengaluru,Karnataka,South,Tier 1,1220
+CUST_01116,Client Enterprise 1116,Pharmaceuticals,Chandigarh,Punjab,North,Tier 2,1656
+CUST_01117,Client Enterprise 1117,Automotive,Surat,Gujarat,West,Tier 2,501
+CUST_01118,Client Enterprise 1118,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,1259
+CUST_01119,Client Enterprise 1119,Retail FMCG,Kolkata,West Bengal,East,Tier 1,1982
+CUST_01120,Client Enterprise 1120,Retail FMCG,Vadodara,Gujarat,West,Tier 2,2503
+CUST_01121,Client Enterprise 1121,Automotive,Chennai,Tamil Nadu,South,Tier 1,1997
+CUST_01122,Client Enterprise 1122,Retail FMCG,Chandigarh,Punjab,North,Tier 2,379
+CUST_01123,Client Enterprise 1123,Industrial Heavy,Guwahati,Assam,East,Tier 3,1749
+CUST_01124,Client Enterprise 1124,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,987
+CUST_01125,Client Enterprise 1125,Retail FMCG,Vadodara,Gujarat,West,Tier 2,1442
+CUST_01126,Client Enterprise 1126,Retail FMCG,Thiruvananthapuram,Kerala,South,Tier 2,2361
+CUST_01127,Client Enterprise 1127,Electronics,Gurugram,Haryana,North,Tier 1,2438
+CUST_01128,Client Enterprise 1128,Retail FMCG,Vadodara,Gujarat,West,Tier 2,318
+CUST_01129,Client Enterprise 1129,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,2002
+CUST_01130,Client Enterprise 1130,Automotive,Chennai,Tamil Nadu,South,Tier 1,767
+CUST_01131,Client Enterprise 1131,Pharmaceuticals,Surat,Gujarat,West,Tier 2,122
+CUST_01132,Client Enterprise 1132,Electronics,Ahmedabad,Gujarat,West,Tier 1,660
+CUST_01133,Client Enterprise 1133,Retail FMCG,Chandigarh,Punjab,North,Tier 2,771
+CUST_01134,Client Enterprise 1134,Automotive,Kochi,Kerala,South,Tier 2,1596
+CUST_01135,Client Enterprise 1135,Automotive,Kochi,Kerala,South,Tier 2,1643
+CUST_01136,Client Enterprise 1136,Electronics,Lucknow,Uttar Pradesh,North,Tier 2,332
+CUST_01137,Client Enterprise 1137,Retail FMCG,Nagpur,Maharashtra,West,Tier 2,1079
+CUST_01138,Client Enterprise 1138,Automotive,Ahmedabad,Gujarat,West,Tier 1,509
+CUST_01139,Client Enterprise 1139,Electronics,Chennai,Tamil Nadu,South,Tier 1,2073
+CUST_01140,Client Enterprise 1140,Electronics,Madurai,Tamil Nadu,South,Tier 2,2551
+CUST_01141,Client Enterprise 1141,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,1942
+CUST_01142,Client Enterprise 1142,Automotive,Chennai,Tamil Nadu,South,Tier 1,1527
+CUST_01143,Client Enterprise 1143,Pharmaceuticals,Salem,Tamil Nadu,South,Tier 2,661
+CUST_01144,Client Enterprise 1144,Automotive,Vadodara,Gujarat,West,Tier 2,1057
+CUST_01145,Client Enterprise 1145,Automotive,Nagpur,Maharashtra,West,Tier 2,539
+CUST_01146,Client Enterprise 1146,Retail FMCG,Salem,Tamil Nadu,South,Tier 2,1625
+CUST_01147,Client Enterprise 1147,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,1687
+CUST_01148,Client Enterprise 1148,Electronics,Patna,Bihar,East,Tier 2,705
+CUST_01149,Client Enterprise 1149,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,2427
+CUST_01150,Client Enterprise 1150,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,792
+CUST_01151,Client Enterprise 1151,Retail FMCG,Surat,Gujarat,West,Tier 2,992
+CUST_01152,Client Enterprise 1152,Electronics,Chandigarh,Punjab,North,Tier 2,1806
+CUST_01153,Client Enterprise 1153,Pharmaceuticals,Jaipur,Rajasthan,North,Tier 2,1009
+CUST_01154,Client Enterprise 1154,Automotive,Madurai,Tamil Nadu,South,Tier 2,693
+CUST_01155,Client Enterprise 1155,Automotive,Patna,Bihar,East,Tier 2,2534
+CUST_01156,Client Enterprise 1156,Pharmaceuticals,Bhubaneswar,Odisha,East,Tier 2,1559
+CUST_01157,Client Enterprise 1157,Retail FMCG,Ahmedabad,Gujarat,West,Tier 1,692
+CUST_01158,Client Enterprise 1158,Retail FMCG,Visakhapatnam,Andhra Pradesh,South,Tier 2,465
+CUST_01159,Client Enterprise 1159,Industrial Heavy,Visakhapatnam,Andhra Pradesh,South,Tier 2,2581
+CUST_01160,Client Enterprise 1160,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,1287
+CUST_01161,Client Enterprise 1161,Automotive,Patna,Bihar,East,Tier 2,1355
+CUST_01162,Client Enterprise 1162,Industrial Heavy,Hyderabad,Telangana,South,Tier 1,2207
+CUST_01163,Client Enterprise 1163,Pharmaceuticals,Hyderabad,Telangana,South,Tier 1,1330
+CUST_01164,Client Enterprise 1164,Automotive,Chandigarh,Punjab,North,Tier 2,1100
+CUST_01165,Client Enterprise 1165,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,581
+CUST_01166,Client Enterprise 1166,Pharmaceuticals,Visakhapatnam,Andhra Pradesh,South,Tier 2,2552
+CUST_01167,Client Enterprise 1167,Industrial Heavy,Madurai,Tamil Nadu,South,Tier 2,169
+CUST_01168,Client Enterprise 1168,Retail FMCG,Pune,Maharashtra,West,Tier 1,660
+CUST_01169,Client Enterprise 1169,Industrial Heavy,Nagpur,Maharashtra,West,Tier 2,1843
+CUST_01170,Client Enterprise 1170,Industrial Heavy,Pune,Maharashtra,West,Tier 1,827
+CUST_01171,Client Enterprise 1171,Pharmaceuticals,Patna,Bihar,East,Tier 2,418
+CUST_01172,Client Enterprise 1172,Industrial Heavy,Chennai,Tamil Nadu,South,Tier 1,396
+CUST_01173,Client Enterprise 1173,Retail FMCG,Chennai,Tamil Nadu,South,Tier 1,1003
+CUST_01174,Client Enterprise 1174,Automotive,Coimbatore,Tamil Nadu,South,Tier 2,1750
+CUST_01175,Client Enterprise 1175,Retail FMCG,Delhi,Delhi,North,Tier 1,2172
+CUST_01176,Client Enterprise 1176,Pharmaceuticals,Patna,Bihar,East,Tier 2,1854
+CUST_01177,Client Enterprise 1177,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,457
+CUST_01178,Client Enterprise 1178,Industrial Heavy,Chandigarh,Punjab,North,Tier 2,2322
+CUST_01179,Client Enterprise 1179,Electronics,Jaipur,Rajasthan,North,Tier 2,1256
+CUST_01180,Client Enterprise 1180,Retail FMCG,Madurai,Tamil Nadu,South,Tier 2,443
+CUST_01181,Client Enterprise 1181,Electronics,Delhi,Delhi,North,Tier 1,756
+CUST_01182,Client Enterprise 1182,Retail FMCG,Noida,Uttar Pradesh,North,Tier 1,1720
+CUST_01183,Client Enterprise 1183,Automotive,Gurugram,Haryana,North,Tier 1,1390
+CUST_01184,Client Enterprise 1184,Pharmaceuticals,Kolkata,West Bengal,East,Tier 1,1097
+CUST_01185,Client Enterprise 1185,Electronics,Coimbatore,Tamil Nadu,South,Tier 2,473
+CUST_01186,Client Enterprise 1186,Automotive,Ahmedabad,Gujarat,West,Tier 1,1977
+CUST_01187,Client Enterprise 1187,Industrial Heavy,Jaipur,Rajasthan,North,Tier 2,345
+CUST_01188,Client Enterprise 1188,Electronics,Thiruvananthapuram,Kerala,South,Tier 2,609
+CUST_01189,Client Enterprise 1189,Electronics,Chennai,Tamil Nadu,South,Tier 1,166
+CUST_01190,Client Enterprise 1190,Pharmaceuticals,Mysuru,Karnataka,South,Tier 2,1540
+CUST_01191,Client Enterprise 1191,Industrial Heavy,Delhi,Delhi,North,Tier 1,1181
+CUST_01192,Client Enterprise 1192,Retail FMCG,Mysuru,Karnataka,South,Tier 2,639
+CUST_01193,Client Enterprise 1193,Retail FMCG,Bhubaneswar,Odisha,East,Tier 2,603
+CUST_01194,Client Enterprise 1194,Automotive,Patna,Bihar,East,Tier 2,1492
+CUST_01195,Client Enterprise 1195,Pharmaceuticals,Guwahati,Assam,East,Tier 3,1234
+CUST_01196,Client Enterprise 1196,Automotive,Delhi,Delhi,North,Tier 1,1197
+CUST_01197,Client Enterprise 1197,Industrial Heavy,Kolkata,West Bengal,East,Tier 1,435
+CUST_01198,Client Enterprise 1198,Pharmaceuticals,Vadodara,Gujarat,West,Tier 2,2212
+CUST_01199,Client Enterprise 1199,Automotive,Pune,Maharashtra,West,Tier 1,2166
+CUST_01200,Client Enterprise 1200,Electronics,Gurugram,Haryana,North,Tier 1,1626

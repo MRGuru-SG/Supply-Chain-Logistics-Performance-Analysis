@@ -1,0 +1,13 @@
+Warehouse_ID,Warehouse_Name,State,Region,Capacity_SqFt,Avg_Dispatch_Lag_Hrs
+WH_CHE,Sriperumbudur Hub,Tamil Nadu,South,350000,5.5
+WH_BLR,Hosur Mega Center,Karnataka,South,280000,6.2
+WH_HYD,Shamshabad Logistics,Telangana,South,220000,5.8
+WH_MUM,Bhiwandi Central,Maharashtra,West,450000,8.4
+WH_PUN,Chakan Industrial Hub,Maharashtra,West,190000,6.0
+WH_DEL,Okhla Logistics,Delhi,North,310000,7.2
+WH_GUR,Manesar Mega Park,Haryana,North,400000,6.8
+WH_KOL,Dankuni Eastern Hub,West Bengal,East,260000,8.0
+WH_AMD,Sanand Logistics,Gujarat,West,240000,5.9
+WH_COI,Coimbatore Inland,Tamil Nadu,South,160000,4.8
+WH_NAG,Nagpur Multimodal Hub,Maharashtra,Central,380000,6.5
+WH_LUK,Lucknow Regional,Uttar Pradesh,North,180000,7.5
